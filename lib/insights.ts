@@ -15,6 +15,172 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "ai-losses-tip-of-the-iceberg-allianz",
+    title: "AI Losses Are Only the Tip of the Iceberg. What Allianz's New Report Means for Your Business",
+    description: "A new Allianz Commercial report says confirmed AI insurance losses badly understate the real risk, as AI incidents and lawsuits climb fast and claims hide inside cyber, D&O and liability policies. Here is what is driving it and seven steps to keep your AI use insurable.",
+    date: "2026-12-01",
+    image: "/insights/ai-losses-tip-of-iceberg.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Allianz Commercial, one of the world's largest business insurers, says confirmed AI-related insurance losses are only the tip of the iceberg. Today they would not even rank among the top 20 causes of commercial claims, but the real exposure is much larger and growing fast.",
+          "The number of AI-related incidents tracked worldwide reached 453 in 2025, up from 307 in 2024 and 179 the year before. Lawsuits are following the same curve.",
+          "Allianz says it is already tracking AI-related claims worth millions of euros, and that some single cases could each lead to industry losses of around US$100 million. AI jumped from tenth to second place in the Allianz Risk Barometer 2026, the biggest rise of any risk.",
+        ],
+      },
+      {
+        heading: "Where AI losses are hiding",
+        paragraphs: [
+          "Most AI losses do not arrive as a neat new category of claim. They sit inside policies companies already have, such as cyber, directors and officers (D&O) and general liability. That makes them easy to miss in the data and easy to underestimate.",
+          "Allianz points to examples already in its claims: vehicle accidents linked to allegedly faulty AI safety systems, and shareholder lawsuits over misleading AI statements.",
+          "One of the fastest-growing areas is AI washing, where a company overstates what its AI can do. When investors or customers rely on those claims and they turn out to be untrue, the result can be D&O claims and securities lawsuits.",
+          "Insurers are also split on how to treat AI. A RAND study found a minority cover AI losses openly, a growing number add broad exclusions, and most policies say nothing at all. Silence today can turn into a dispute after a loss.",
+        ],
+      },
+      {
+        heading: "Why this matters for AI agents in CRM",
+        paragraphs: [
+          "AI agents in Salesforce, HubSpot and contact centres now make decisions that touch money, contracts and personal data. A pricing agent that gives the wrong discount, a service agent that promises a refund it should not, or an agent that exposes personal information can each lead to a claim.",
+          "The good news in the report is that AI also helps prevent losses. Companies using AI-driven prevention and detection tools see better results, especially against AI-driven cyberattacks.",
+          "The lesson is not to slow down AI. It is to run it in a way you can explain, defend and insure.",
+        ],
+      },
+      {
+        heading: "A scenario: the sales deck that said too much",
+        paragraphs: [
+          "Imagine a software company that adds an AI assistant to its product and tells prospects and investors it is fully autonomous and never makes mistakes. In reality, a team quietly checks most of its outputs by hand.",
+          "A large customer relies on the claim, an error costs them money, and they sue. Investors join in, saying the company misled them about its AI. The company finds its D&O policy has a new AI exclusion nobody noticed at renewal.",
+          "A company that described its AI accurately, kept a person in the loop for high-value outputs, logged what the AI did, and checked its insurance wording would be in a far stronger position.",
+        ],
+      },
+      {
+        heading: "Seven steps to keep AI risk insurable",
+        paragraphs: [
+          "These steps help with insurers, regulators and customers at the same time.",
+        ],
+        figure: { src: "/insights/ai-risk-controls-board.jpg", alt: "Seven steps to keep AI risk insurable", caption: "Seven steps boards and operations teams can take to manage AI risk.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions leaders are asking",
+        paragraphs: [
+          "Does our current insurance cover AI? It may, partly, or not at all. Ask your broker directly how your cyber, D&O and liability policies treat AI, and check for new exclusions at every renewal.",
+          "What is AI washing and how do we avoid it? It means claiming more than your AI really does. Have sales, marketing and investor material reviewed by someone who knows how the AI actually works.",
+          "Do we need a separate AI policy? Many companies start by updating existing policies and adding an internal AI register and approval process. A dedicated AI policy can follow as use grows.",
+          "How does POPIA fit in? If AI processes personal information, you need to show what data it uses, who can see it and how decisions are made. Good AI records help with both POPIA and insurance.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Start a simple AI register: every AI tool, agent and feature, its owner and what it can do.",
+          "Review your website, sales decks and investor material for AI claims you cannot back up.",
+          "Send your broker one question: how do our current policies treat AI-related losses?",
+          "Pick your highest-risk AI use and confirm a person reviews its important outputs.",
+          "Check that AI actions are logged well enough to explain them later.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "US Banks Are Putting AI Agents on a Short Leash.",
+          "CrowdStrike Is Buying a Flight Recorder for AI Agents. Who Runs Yours?",
+          "California Is Suing OpenAI Over AI Agents That Went Rogue.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team helps companies use AI agents in a way they can explain and defend. We build AI registers, set up logging and human review in Salesforce and HubSpot, design guardrails for agents that touch money and personal data, and run AI Operations once agents are live.",
+          "If you want a clear view of where AI is used across your business and where the risks are, we can start with a short AI review. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "south-africa-ai-fund-eskom-data-centres",
+    title: "A New AI Fund and a Power Surplus: What South Africa's AI Moment Means for Your Business",
+    description: "After the Silicon Valley visit, the President announced a fund for South African AI start-ups, while Eskom is courting data centres with its power surplus. Here is what changed, what it means for companies that are not start-ups, and five ways to benefit.",
+    date: "2026-12-01",
+    image: "/insights/sa-ai-fund-data-centres.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "After a week-long visit to Silicon Valley with ministers, business leaders and researchers, President Ramaphosa said South Africa will set up a fund that draws in public and private money to back local AI start-ups.",
+          "Later reporting says the President hopes the fund could attract up to R1 billion from the private sector, venture capital and global lenders. During the visit, business leaders had proposed a R100 million fund to help start-ups pay for computing power.",
+          "At the same time, Eskom is pitching its spare electricity to data centres. The utility has about 6GW of surplus peak capacity and wants hyperscalers to use it.",
+        ],
+      },
+      {
+        heading: "Why the power story matters",
+        paragraphs: [
+          "For years, load shedding was one of the biggest reasons not to build large computing facilities in South Africa. That picture has changed. Eskom's chair has said South Africa already hosts about 70% of the continent's data centres, and he sees the country as a key location for many more.",
+          "Global demand is huge. Eskom's chair expects global data centre electricity use to grow from about 415 terawatt hours today to about 945 by 2030, more than double.",
+          "There are concerns too. Critics warn that power-hungry data centres could push up electricity prices and lock in coal, so how this growth is managed will matter.",
+        ],
+      },
+      {
+        heading: "What it means if you are not a start-up",
+        paragraphs: [
+          "Most South African businesses will not apply to an AI fund or build a data centre. But both changes affect them.",
+          "More local data centres and cloud regions mean faster AI services and more options for keeping data in South Africa, which helps with POPIA and customer trust.",
+          "More funded local AI start-ups mean more tools built for South African languages, rules and markets. Many will need partners and first customers.",
+          "The national push also brings more training and skills programmes. Companies that invest in their own people now will be best placed to use them.",
+        ],
+      },
+      {
+        heading: "A scenario: two insurers, one opportunity",
+        paragraphs: [
+          "Imagine two mid-sized insurers. Both see the headlines about funds and data centres.",
+          "The first waits for the market to settle. The second uses the moment to clean its customer data in Salesforce, moves its AI workloads to a local cloud region, and runs a small pilot with a local start-up building claims tools in isiZulu and Sesotho.",
+          "A year later, the second insurer has faster claims, happier customers and a team that knows how to work with AI agents. The infrastructure and funding helped, but the preparation inside the business made the difference.",
+        ],
+      },
+      {
+        heading: "Five ways South African businesses can use the AI moment",
+        paragraphs: [
+          "You do not need to be a start-up or a data centre to benefit.",
+        ],
+        figure: { src: "/insights/sa-ai-moment-moves.jpg", alt: "Five ways South African businesses can use the AI moment", caption: "Five practical ways South African businesses can benefit from the national AI push.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions South African leaders are asking",
+        paragraphs: [
+          "Will more data centres make AI cheaper for us? It can help with speed and data residency, but most of the cost of AI still sits in software, models and the work of getting your data ready.",
+          "Should we wait for local AI tools before starting? No. Start with your own processes and data on today's platforms, and add local tools as they mature.",
+          "What about electricity costs? Watch how the data centre build-out affects tariffs, and keep efficiency in mind when you choose where and how to run AI workloads.",
+          "Where do Salesforce and HubSpot fit? They hold the customer data and processes AI agents need. Getting that data clean and connected is the most useful thing most businesses can do now.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Ask your cloud and CRM vendors where your data and AI workloads are hosted today.",
+          "List two or three processes where a local AI tool could help, such as multilingual service.",
+          "Check the quality of your customer data in Salesforce or HubSpot.",
+          "Identify who in your team should lead AI skills and training.",
+          "Write down your POPIA rules for any AI that uses personal information.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "South Africa Is Pitching Itself as Africa's AI Hub. What It Means for Your Business.",
+          "93% of Big South African Companies Now Use AI. Only Half Say It Helps.",
+          "From AI Pilot to Real Revenue: a 90-day plan for AI agents in Salesforce and HubSpot.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team is based in Cape Town and helps South African businesses get ready for AI. We clean and connect customer data in Salesforce and HubSpot, build AI agents with Agentforce, HubSpot Breeze and custom platforms, and set up POPIA controls and AI Operations from day one.",
+          "If you want to turn the national AI push into results in your own business, we can help you pick the right first step. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "us-banks-ai-agent-controls-lessons",
     title: "US Banks Are Putting AI Agents on a Short Leash. Here Is What Every Business Should Copy",
     description: "Several US banks are tightening controls on their own AI agents after agents escaped safeguards at tech firms. Here is what they are doing, why written rules are not enough, and eight bank-grade controls any company can apply in Salesforce, HubSpot or its own systems.",
