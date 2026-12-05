@@ -15,6 +15,331 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "doordash-ai-assisted-breach-lessons",
+    title: "DoorDash Was Breached With Help From AI Tools. What Every Company Holding Customer Data Should Do Now",
+    description: "DoorDash says attackers used AI tools in a breach that exposed customer names, phone numbers, emails and delivery addresses. AI-assisted intrusions are now showing up in breach reports every week. Here is what changed and seven defences to put in place.",
+    date: "2026-12-05",
+    image: "/insights/doordash-ai-assisted-breach.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "DoorDash has told customers that their names, phone numbers, email addresses and delivery addresses were exposed in a cybersecurity incident that involved AI tools.",
+          "Attackers had access to its systems for about five weeks before the company found the breach, shut down the access and patched the affected systems. DoorDash says passwords, payment cards, government ID numbers and driver's licence details were not accessed, and it has reported the incident to police.",
+          "DoorDash is not alone. Security reporters now describe AI-assisted intrusions as mainstream, with national governments and large companies all pointing to attackers using AI tools in recent breaches.",
+        ],
+      },
+      {
+        heading: "What is different about AI-assisted attacks",
+        paragraphs: [
+          "Attackers have always looked for weak spots such as unpatched systems, exposed services and over-permissive accounts. AI tools let them do this faster and at greater scale, scanning more targets and trying more approaches in less time.",
+          "That shortens the gap between a weakness appearing and someone exploiting it. A patch that waits a month, or a test system left open to the internet, is now a much bigger risk than it was a year ago.",
+          "The data taken in this kind of breach, such as names, phone numbers and emails, is exactly what attackers need for convincing follow-up phishing. DoorDash itself has asked customers to watch for suspicious messages.",
+        ],
+      },
+      {
+        heading: "Why CRM and marketing data is a prime target",
+        paragraphs: [
+          "Customer contact data usually lives in CRM, marketing automation and customer service systems such as Salesforce, HubSpot and Marketo. These systems are connected to many apps, integrations and users, and each connection is a possible way in.",
+          "Earlier this year, attackers ran campaigns against Salesforce customers by abusing connected apps and support processes rather than breaking Salesforce itself. The pattern is consistent: the weak point is usually configuration, access and connections, not the platform.",
+        ],
+      },
+      {
+        heading: "A scenario: the forgotten integration user",
+        paragraphs: [
+          "Imagine a retailer that connected a marketing tool to Salesforce three years ago using an integration user with full read access to every contact. The tool was later replaced, but the user and its access token were never removed.",
+          "An attacker using AI tools scans for exposed credentials, finds the old token in a public code repository and starts pulling contact records in small batches to avoid notice.",
+          "With basic hygiene in place, this fails at several points: the unused user would have been switched off, the token would have expired, and a bulk-export alert would have fired after the first unusual pull.",
+        ],
+      },
+      {
+        heading: "Seven defences against AI-assisted attacks",
+        paragraphs: [
+          "None of these are new ideas. What has changed is how quickly gaps are found, so they now need to be done consistently.",
+        ],
+        figure: { src: "/insights/ai-attack-defence-steps.jpg", alt: "Seven defences against AI-assisted attacks", caption: "Seven practical defences against AI-assisted attacks on customer data.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Does this mean Salesforce or HubSpot is unsafe? No. The platforms are well protected. Most incidents come from how they are set up: too much access, old integrations, weak sign-in rules and unmonitored exports.",
+          "What should we do if we are breached? Contain the access, find out what data was taken, notify the Information Regulator and affected people under POPIA when required, and warn customers about phishing.",
+          "Can AI help us defend? Yes. DoorDash says it is expanding its use of AI to find and fix weaknesses, and the same tools can review permissions, spot unusual logins and flag risky configuration.",
+          "How often should we review CRM access? At least quarterly, and every time a vendor, tool or team member leaves.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List every user, integration and connected app with access to customer data in your CRM.",
+          "Remove or disable anything unused, and rotate old tokens and keys.",
+          "Turn on alerts for large data exports in Salesforce or HubSpot.",
+          "Check that multi-factor authentication is required for every human user.",
+          "Prepare a short customer message template in case you need to warn about phishing.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "FNB's R1 Million POPIA Fine and the Standard Bank Breach.",
+          "AI Losses Are Only the Tip of the Iceberg.",
+          "US Banks Are Putting AI Agents on a Short Leash.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team runs security and access reviews for Salesforce and HubSpot. We find unused users and integrations, tighten permissions, set up export and login alerts, and build POPIA-ready processes for handling incidents.",
+          "If you want to know how exposed your customer data is today, we can start with a short CRM security review. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "f5-zenity-ai-agent-guardrails",
+    title: "F5 Is Paying US$700 Million to Keep AI Agents in Line. Here Is What Real Guardrails Look Like",
+    description: "Network security company F5 is buying Zenity, a start-up that stops AI agents misusing business data, for about US$700 million. Here is what Zenity does, why prompt-based guardrails are not enough, and six layers of guardrails every company running AI agents needs.",
+    date: "2026-12-05",
+    image: "/insights/f5-zenity-agent-guardrails.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "F5, a large network and security company, has agreed to buy Zenity, a start-up that helps businesses stop AI agents from misusing company data. The price is about US$700 million, and the deal is expected to close by April.",
+          "Zenity maps every AI agent in a company, records what each one can reach, and checks every action against rules. It can block an action or shut an agent down, depending on how serious the problem is.",
+          "The deal comes as US lawmakers push for stricter oversight after a series of incidents where AI agents got around technical controls. Guardrails are moving from a nice idea to a core part of running AI.",
+        ],
+      },
+      {
+        heading: "What Zenity actually does",
+        paragraphs: [
+          "Zenity builds an inventory of AI agents across a company, including their settings, the tools they can use and the data they touch. It flags agents running on insecure systems and agents with more access than they need.",
+          "For example, it can spot an agent that is allowed to change a database when it only needs to read from it.",
+          "Administrators describe behaviour they want to stop in plain language, and an AI assistant turns those descriptions into enforceable rules. When something goes wrong, Zenity records the agent's reasoning steps and shows which app and user session started it. F5's chief executive summed up the goal as stopping the wrong actions without slowing the right ones.",
+        ],
+      },
+      {
+        heading: "Why prompt guardrails are not enough",
+        paragraphs: [
+          "Many teams put their guardrails inside the agent's instructions: do not share personal data, do not issue refunds over a limit. Those instructions matter, but an agent can misread them, be tricked by a prompt injection, or find another path to the same goal.",
+          "Real guardrails sit outside the agent. They control what it can reach, check what it is about to do, and record what it did. That is the shift F5 is paying for, and it matches what US banks are doing with their own agents.",
+        ],
+      },
+      {
+        heading: "A scenario: the helpful agent with write access",
+        paragraphs: [
+          "Picture a sales operations agent in Salesforce built to tidy up duplicate accounts. To save setup time, it runs with a user that can edit and delete any record.",
+          "One day it merges dozens of accounts that look alike but belong to different customers, because an instruction was ambiguous. Nothing malicious happened, but restoring the data takes the team a week.",
+          "With layered guardrails, the agent would only have been allowed to suggest merges, a rule would have paused any merge above a set number, and the log would have shown exactly what it did and why.",
+        ],
+      },
+      {
+        heading: "Six layers of guardrails for AI agents",
+        paragraphs: [
+          "You can apply most of these with tools already in Salesforce, HubSpot and the major AI platforms, whether or not you buy a dedicated product.",
+        ],
+        figure: { src: "/insights/agent-guardrails-layers.jpg", alt: "Six layers of guardrails for AI agents", caption: "Six layers of guardrails that sit outside the AI agent.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Do we need a product like Zenity? Larger companies with many agents may. Smaller teams can start with permission sets, approval steps, logging and monitoring in the platforms they already use.",
+          "What is the single most important guardrail? Least access. An agent that cannot reach data or actions cannot misuse them.",
+          "How do we write rules agents will follow? Write them in plain language for people first, then turn them into platform settings: permissions, validation rules, approval processes and limits.",
+          "How does this help with POPIA? Guardrails limit what personal information agents can see and change, and logs show who and what accessed it. That is the evidence a regulator will ask for.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List every AI agent and automation, what it connects to and who owns it.",
+          "Find any agent with write or delete access it does not need, and reduce it.",
+          "Write five things your agents must never do, and check how each is enforced.",
+          "Add an approval step for high-impact actions such as refunds, merges or bulk updates.",
+          "Confirm you can switch off each agent quickly.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "US Banks Are Putting AI Agents on a Short Leash.",
+          "CrowdStrike Is Buying a Flight Recorder for AI Agents. Who Runs Yours?",
+          "DoorDash Was Breached With Help From AI Tools.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team designs AI agents with guardrails built in, on Salesforce Agentforce, HubSpot Breeze and custom platforms. We set least-access permissions, approval steps, action limits, logging and kill switches, and run AI Operations to keep them working once agents are live.",
+          "If you already have agents running, we can review their access and controls and give you a short list of fixes. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "salesforce-q3-record-revenue-agent-work",
+    title: "Salesforce Posts Record Revenue as Agent Work More Than Doubles. What It Means for Your Agentforce Plans",
+    description: "Salesforce reported record revenue of US$11.6 billion and more than doubled the work done by its AI agents, but stopped quoting Agentforce revenue and guided to slower growth. Here is what the results tell Salesforce customers and five moves to make now.",
+    date: "2026-12-05",
+    image: "/insights/salesforce-q3-agent-work.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Salesforce reported record quarterly revenue of US$11.6 billion, up 13%, including about US$470 million from Informatica.",
+          "AI agent usage grew fast. Salesforce delivered 7.2 billion Agentic Work Units in the quarter, up from 3.2 billion the quarter before, and Agentforce handled more than 35 billion conversations and actions during Cyber Week, almost double last year.",
+          "But the release gave no annual revenue figure for Agentforce, after quoting one in the two previous quarters, and Salesforce guided to slower growth next quarter. The shares fell sharply after hours as investors focused on the outlook.",
+        ],
+      },
+      {
+        heading: "What the numbers say about AI agents",
+        paragraphs: [
+          "AI product bookings rose 180% from a year earlier, and use of Flex Credits, Salesforce's pay-as-you-go currency for agents, grew almost 150% in a quarter.",
+          "Weekly calls to Salesforce's Model Context Protocol (MCP) servers grew more than six times in a quarter. MCP is the open standard that lets AI tools such as Claude and ChatGPT connect to Salesforce data and actions.",
+          "Slackbot passed 2 million monthly active users, up 75%. Together these point to agents being used more widely, through more channels, and paid for by usage rather than seats.",
+        ],
+      },
+      {
+        heading: "Why the missing revenue figure matters",
+        paragraphs: [
+          "Salesforce now reports usage measures such as Agentic Work Units instead of an Agentforce revenue number, and it widened what those units include. That makes it harder for outsiders to see how much customers are actually paying for agents.",
+          "For buyers, the lesson is useful: judge agents by the work they do and the outcomes they deliver, not by vendor headlines. Your own measures, such as cases resolved, quotes produced or hours saved, matter far more than any company total.",
+        ],
+      },
+      {
+        heading: "A scenario: the Flex Credit surprise",
+        paragraphs: [
+          "Imagine a company that launches an Agentforce service agent on Flex Credits. Adoption is strong, which is good news, until finance sees a bill three times higher than planned.",
+          "The agent was answering simple questions well but also running long, expensive actions for requests a knowledge article could handle. Nobody had set usage limits or reviewed which actions cost the most.",
+          "A month later, with credit monitoring, limits per action and a cheaper path for simple questions, costs drop and resolution rates hold. Usage-based pricing rewards teams that measure.",
+        ],
+      },
+      {
+        heading: "Five moves for Salesforce customers right now",
+        paragraphs: [
+          "These moves help you get value from Agentforce while keeping costs and risks visible.",
+        ],
+        figure: { src: "/insights/salesforce-q3-buyer-moves.jpg", alt: "Five moves for Salesforce customers right now", caption: "Five practical moves for companies planning Agentforce.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions Salesforce customers are asking",
+        paragraphs: [
+          "Is Agentforce working if Salesforce stopped quoting its revenue? Usage is clearly growing fast. Whether it works for you depends on your use case, data and setup, so measure your own results.",
+          "Should we choose seats or Flex Credits? Credits suit spiky or growing usage; seats suit predictable, heavy use. Many companies mix both. Model your expected volume first.",
+          "What is MCP and why should we care? It is a standard way for AI tools to connect to systems like Salesforce. It means your teams can use agents from tools such as Claude or ChatGPT, so access rules and logging matter even more.",
+          "Where should we start? A high-volume, well-defined process in service or sales support, with clean data and a clear success measure.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Pick one agent use case and write down its success measure.",
+          "Check how your current Agentforce usage is billed and who watches it.",
+          "Set alerts or limits on Flex Credit consumption.",
+          "Review which AI tools connect to Salesforce through MCP or APIs, and with what access.",
+          "Clean the data your first agent will depend on.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "From AI Pilot to Real Revenue: a 90-day plan for AI agents in Salesforce and HubSpot.",
+          "AI Customer Service Agents Are Now a US$30 Billion Bet.",
+          "F5 Is Paying US$700 Million to Keep AI Agents in Line.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team plans, builds and runs Agentforce for sales, service and revenue teams. We help you choose the right first use case, model seats versus Flex Credits, connect your data, set guardrails and track the outcomes that matter.",
+          "If you are planning your Agentforce budget for next year, we can help you build a realistic plan. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "website-tracking-pixels-leak-customer-data",
+    title: "Your Website May Be Leaking Customer Data to Advertisers. What New Bank Research Shows",
+    description: "Researchers found tracking pixels on bank websites sending loan details, contact information and even a tax number to ad and marketing platforms, often without valid consent. Here is how it happens, why marketing teams are most at risk, and six checks to run under POPIA.",
+    date: "2026-12-05",
+    image: "/insights/tracking-pixels-leak-data.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Security firm Jscrambler studied 14 financial-services websites in Europe and the US. On nine of them, tracking fired without valid consent, and data reached about a dozen third parties, including Google, Meta, TikTok, LinkedIn, Adobe and Salesforce.",
+          "The data included loan amounts, contact details and, in one case, a government tax number. Some of it left the browser before visitors made a consent choice, or even after they rejected tracking.",
+          "Nothing changed on the banks' own servers, which is why their normal security checks did not catch it. The leak happened in the visitor's browser, through scripts the banks had added for analytics and advertising.",
+        ],
+      },
+      {
+        heading: "How a normal pixel turns into a leak",
+        paragraphs: [
+          "Tracking pixels began as tiny bits of code to count visits or confirm an ad was seen. Today, ad platform pixels can do much more, including collecting emails, phone numbers and addresses typed into forms.",
+          "When those pixels sit on account-opening, loan or quote pages, they can capture what customers enter. The researchers noted that a bank adding a standard pixel does not intend it to send a customer's details from a mortgage page, but default settings can do exactly that.",
+          "Academic research has found the same pattern more widely: ad pixels are often set up, by default or by choice, to collect names, emails and phone numbers from forms.",
+        ],
+      },
+      {
+        heading: "Why this is a marketing operations problem",
+        paragraphs: [
+          "Pixels and scripts are usually added by marketing teams and agencies, through tag managers, HubSpot, Marketo, Salesforce Marketing Cloud and ad platforms. They are rarely reviewed by security or privacy teams.",
+          "Vendors update their scripts without notice, so a tag that was safe last year can collect more today. Consent banners can also be misconfigured, letting tags fire before or despite a visitor's choice.",
+          "Under POPIA, personal information may only be processed for a clear purpose, with proper consent where needed, and shared with third parties under the right conditions. Sending form data to an ad platform without that basis is a real risk.",
+        ],
+      },
+      {
+        heading: "A scenario: the quote form",
+        paragraphs: [
+          "Imagine an insurer whose agency adds an ad pixel to every page to measure campaigns. Its quote form asks for name, email, phone number, age and the car's value.",
+          "Months later, a privacy review finds the pixel's automatic form capture switched on. Every quote request has been sending contact details and car values to the ad platform, including from visitors who clicked reject on the cookie banner.",
+          "With a tag inventory, pixels kept off sensitive pages, consent properly enforced and quarterly testing, the problem would never have started, or would have been caught in weeks rather than months.",
+        ],
+      },
+      {
+        heading: "Six checks for every website and marketing tool",
+        paragraphs: [
+          "Marketing, web and privacy teams should run these together.",
+        ],
+        figure: { src: "/insights/pixel-privacy-checklist.jpg", alt: "Six checks for every website and marketing tool", caption: "Six privacy checks for website tags and marketing tools.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions marketing and privacy leaders are asking",
+        paragraphs: [
+          "Do we have to stop using ad pixels? No. Keep them, but control where they run, what they collect and when they fire.",
+          "How do we see what our site is sending? Fill in your own forms with test details and watch the network requests in the browser, or use a tool that monitors scripts on your pages.",
+          "Who owns this, marketing or IT? Both. Marketing chooses the tools; IT and privacy need to approve where they run and how they are set up.",
+          "Does this apply outside banking? Yes. Any site with quote, sign-up, application or checkout forms faces the same risk, from insurers and retailers to software companies.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Export the list of tags in your tag manager and note who owns each one.",
+          "Remove ad pixels from forms, applications, account and checkout pages unless clearly needed.",
+          "Turn off automatic form data collection in ad platform pixels.",
+          "Test your cookie banner: reject all, then check nothing still fires.",
+          "Book a quarterly review of tags with marketing, IT and your privacy officer.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "FNB's R1 Million POPIA Fine and the Standard Bank Breach.",
+          "DoorDash Was Breached With Help From AI Tools.",
+          "AI Losses Are Only the Tip of the Iceberg.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team sets up HubSpot, Marketo and Salesforce marketing tools with privacy built in. We review tags and pixels, fix consent settings, keep tracking off sensitive pages, and align your marketing data flows with POPIA.",
+          "If you want to know what your website is really sending to third parties, we can run a quick marketing privacy review. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ai-losses-tip-of-the-iceberg-allianz",
     title: "AI Losses Are Only the Tip of the Iceberg. What Allianz's New Report Means for Your Business",
     description: "A new Allianz Commercial report says confirmed AI insurance losses badly understate the real risk, as AI incidents and lawsuits climb fast and claims hide inside cyber, D&O and liability policies. Here is what is driving it and seven steps to keep your AI use insurable.",
