@@ -15,6 +15,333 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "ai-agents-own-identity-salesforce-google-microsoft",
+    title: "AI Agents Are Getting Their Own ID Badges. What Salesforce, Google and Microsoft Just Changed",
+    description: "Salesforce launched Agent Identity and Agent Memory, Google gave its team agents their own Workspace accounts, and Microsoft is previewing Agent ID. Here is why agents are getting identities of their own, the risks to watch, and six steps to put in place.",
+    date: "2026-12-10",
+    image: "/insights/agent-identity-memory.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Salesforce has launched Agent Identity and Agent Memory. Agent Identity gives each AI agent its own identity, with Scoped Access defining what it can see and do on behalf of an employee. Agent Memory gives agents a shared, governed understanding of the business and its customers.",
+          "Agent Identity, Scoped Access and a Headless Toolkit for third-party agents working on behalf of an employee became generally available on December 8. Agent Memory works with Agentforce, custom agents and assistants such as Claude, ChatGPT, Copilot and Gemini.",
+          "Salesforce is not alone. Google's new team agents get their own verified Workspace accounts, and Microsoft is previewing Agent ID in Microsoft 365. The message across the industry is the same: agents need identities of their own.",
+        ],
+      },
+      {
+        heading: "Why agents need their own identity",
+        paragraphs: [
+          "Today many AI agents simply use the login of the employee they help. That makes it hard to tell what a person did from what an agent did, and it often gives the agent far more access than it needs.",
+          "With Agent Identity, administrators can give agents distinct identities, define exactly what each one is allowed to access and do, and separate agent actions from employee actions in the records.",
+          "This is the same principle US banks and security companies have been pushing: treat an agent like a new employee with a defined role and limited access, not like a shared key to everything.",
+        ],
+      },
+      {
+        heading: "What Agent Memory adds, and the risks",
+        paragraphs: [
+          "Agent Memory is built on Data 360. It adds a knowledge graph to show how data is connected, and a shared memory that records new facts, preferences and lessons as agents work, then makes them available to other agents according to their permissions.",
+          "That is powerful, but it raises new questions. Analysts point out that identities will overlap: a Salesforce agent may carry one identity from Salesforce and another from Microsoft, and the CIO has to decide which one rules.",
+          "Shared memory also needs rules. If an agent stores something a customer mentioned in passing, such as plans to expand into a new country, who decides whether that belongs in company memory, and for how long? Under POPIA, those choices matter.",
+        ],
+      },
+      {
+        heading: "A scenario: the renewal agent that remembered too much",
+        paragraphs: [
+          "Imagine a renewals agent in Salesforce running under a sales manager's login. It can see every account the manager can, including deals it has nothing to do with.",
+          "On a call, a customer mentions a planned merger in confidence. The agent stores it in memory, and a marketing agent later uses it to target the customer with a campaign. The customer is upset, and nobody can easily tell which agent did what.",
+          "With its own identity, scoped access to renewals only, and memory rules that exclude confidential remarks, the same agent would have done its job without exposing the business.",
+        ],
+      },
+      {
+        heading: "Six steps to give your AI agents proper identities",
+        paragraphs: [
+          "Most of these can be done with features already in Salesforce, Google Workspace and Microsoft 365.",
+        ],
+        figure: { src: "/insights/agent-identity-steps.jpg", alt: "Six steps to give your AI agents proper identities", caption: "Six steps for giving AI agents their own identities and access.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Do we need Agent Identity if we only have one or two agents? Yes, it is easiest to start clean. Retrofitting identities after agents multiply is much harder.",
+          "Which identity system should rule? Most companies should keep their main identity provider as the source of truth, and map platform-specific agent identities back to it.",
+          "What should agents be allowed to remember? Start narrow: business facts and preferences customers expect you to keep. Exclude confidential remarks, sensitive personal information and anything you could not explain to the customer.",
+          "How does this help with POPIA? Distinct identities and scoped access show who and what processed personal information. Governed memory helps you control what is kept and for how long.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List every agent and the identity it runs under today.",
+          "Flag any agent using a person's login or an admin user.",
+          "Write down what each agent should be able to access and do.",
+          "Decide what your agents may and may not store in memory.",
+          "Choose one agent to move to its own scoped identity first.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "F5 Is Paying US$700 Million to Keep AI Agents in Line.",
+          "US Banks Are Putting AI Agents on a Short Leash.",
+          "Salesforce Posts Record Revenue as Agent Work More Than Doubles.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team sets up Agentforce with Agent Identity, Scoped Access and Agent Memory, and connects agents from Claude, ChatGPT, Copilot and Gemini to Salesforce safely. We design permission models, memory rules and logging that stand up to POPIA and audit.",
+          "If your agents still run under shared or employee logins, we can help you move them to proper identities. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "woolworths-australia-loyalty-database-breach",
+    title: "A Loyalty Database Breach Puts 14 Million Records at Risk. Lessons for Every Company With a Customer Programme",
+    description: "Australia's Woolworths Group says criminals stole data from a customer and loyalty database holding about 14 million records, and a seller is offering millions of them online. Here is what happened and seven ways to protect your own customer and loyalty data.",
+    date: "2026-12-10",
+    image: "/insights/woolworths-loyalty-breach.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Woolworths Group in Australia, not the South African retailer of the same name, has confirmed that cyber criminals accessed its customer database, which holds about 14 million Australian customer and loyalty programme records.",
+          "The stolen data included names, email addresses, phone numbers, home addresses, dates of birth and Everyday Rewards loyalty card numbers. A seller on a dark web forum claims to have 10.3 million records and is asking between US$100,000 and US$200,000 for them. Woolworths says it has not verified the listing.",
+          "The retailer took the database offline, locked down its rewards app and website, and added protection for customers' points balances, while stores and online shopping kept running.",
+        ],
+      },
+      {
+        heading: "Why loyalty data is so valuable to criminals",
+        paragraphs: [
+          "A loyalty database is one of the richest customer records a company holds. Names, birthdays, addresses, phones and emails for millions of shoppers make a ready-made list for scammers.",
+          "Loyalty points are also stored value. Once criminals can reach accounts, they can try to spend or move points, which is why Woolworths added extra protection to balances.",
+          "The timing makes it worse. During the festive season, fake promotions, delivery notices and messages pretending to be the retailer are more likely to fool people.",
+        ],
+      },
+      {
+        heading: "What South African companies should take from it",
+        paragraphs: [
+          "Many South African retailers, banks, airlines, telecoms and insurers run loyalty and rewards programmes, often built on CRM and marketing platforms such as Salesforce, HubSpot and Marketo, or on custom databases.",
+          "Under POPIA, companies must keep personal information secure, collect only what they need, and notify the Information Regulator and affected people when a breach happens. A breach of a loyalty database touches all three.",
+          "The lesson is not that loyalty programmes are unsafe. It is that the database behind them deserves the same protection as payment data.",
+        ],
+      },
+      {
+        heading: "A scenario: the rewards database nobody owned",
+        paragraphs: [
+          "Imagine a retailer whose rewards programme grew over ten years. Marketing owns the campaigns, IT owns the servers, and a vendor runs the app. Nobody owns the database as a whole.",
+          "Full birth dates are collected because someone once wanted a birthday campaign. Dozens of staff and three agencies have admin access. No one watches for large exports.",
+          "When an attacker gets in through an old agency account, they pull millions of records over a weekend. With one owner, minimal data, limited access and an export alert, the attack would have been far smaller or stopped early.",
+        ],
+      },
+      {
+        heading: "Seven ways to protect a customer and loyalty database",
+        paragraphs: [
+          "These steps apply whether your programme runs on Salesforce, HubSpot, Marketo or your own systems.",
+        ],
+        figure: { src: "/insights/loyalty-data-protection.jpg", alt: "Seven ways to protect a customer and loyalty database", caption: "Seven steps to protect customer and loyalty programme data.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Is this the South African Woolworths? No. This breach affects Woolworths Group in Australia. Woolworths South Africa is a separate company.",
+          "Should we stop collecting birth dates? Only collect what you use. A birth month may be enough for birthday offers, and it is far less useful to criminals.",
+          "How fast must we notify people under POPIA? As soon as reasonably possible after discovering a breach. Prepare your messages and process in advance.",
+          "What can customers do? Be wary of messages that mention their loyalty account, never share one-time codes, and check points balances through the official app.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Name one owner for your customer and loyalty database.",
+          "List every field you collect and remove any you do not use.",
+          "Review who, including agencies and vendors, has admin or export access.",
+          "Set alerts for large data exports and unusual points activity.",
+          "Draft the customer message you would send after a breach.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "DoorDash Was Breached With Help From AI Tools.",
+          "Your Website May Be Leaking Customer Data to Advertisers.",
+          "FNB's R1 Million POPIA Fine and the Standard Bank Breach.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team builds and secures customer and loyalty data in Salesforce, HubSpot and Marketo. We cut unnecessary data, tighten access, set up export and activity alerts, and prepare POPIA-ready breach processes.",
+          "If you run a customer or rewards programme, we can review how well its data is protected. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "claude-managed-agents-amazon-bedrock-aws",
+    title: "Claude Agents Now Run Inside AWS. What Claude Managed Agents on Amazon Bedrock Means for Your Business",
+    description: "At AWS re:Invent, AWS and Anthropic launched Claude Managed Agents on Amazon Bedrock in public preview, and made Claude available in customers' own data centres through AWS AI Factories. Here is what changed, where your data and tools sit, and five steps to start safely.",
+    date: "2026-12-10",
+    image: "/insights/claude-managed-agents-aws.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "At AWS re:Invent, Anthropic and AWS announced two new ways to use Claude on AWS: Claude Managed Agents for Amazon Bedrock, and Claude via AWS AI Factories.",
+          "Claude Managed Agents for Amazon Bedrock, now in public preview in 14 AWS regions, lets teams build and run agents that work for hours at a time. AWS runs the agent loop and bills for usage, while the tools the agent uses run inside the customer's own AWS account.",
+          "There is no extra charge for Managed Agents. Customers pay only for the Claude models and AWS resources their agents use.",
+        ],
+      },
+      {
+        heading: "Why this matters",
+        paragraphs: [
+          "Running an agent for hours usually means building an environment to run it in and a way to save its progress. Claude Managed Agents takes that work off your team, so you can focus on the task and the controls.",
+          "For companies already on AWS, the big benefit is governance. Agents run under the AWS controls teams already use, such as accounts, permissions and logging, instead of a separate system.",
+          "The second announcement goes further. Through AWS AI Factories, Claude models can now run inside a customer's own data centre, on infrastructure AWS installs and operates there. That opens the door for highly regulated organisations that cannot send data to the public cloud.",
+        ],
+      },
+      {
+        heading: "What to watch in the preview",
+        paragraphs: [
+          "It is a preview, so treat it as a place to learn and test, not yet as the home for your most critical processes.",
+          "One detail matters for security: in the preview, users within the same project are not automatically isolated from each other. Teams should separate projects or accounts deliberately.",
+          "As with any agent, the risk lies in what the tools can reach. If an agent's tools can read your CRM or write to your systems, those permissions need the same care you would give a new employee.",
+        ],
+      },
+      {
+        heading: "A scenario: the overnight contract reviewer",
+        paragraphs: [
+          "Imagine a financial services company that wants an agent to review hundreds of supplier contracts overnight and flag risky clauses into Salesforce.",
+          "Before, the team would have spent weeks building servers, queues and storage to keep a long job running. With Claude Managed Agents on Bedrock, AWS runs the agent, the contract files and tools stay in the company's own AWS account, and the results land in Salesforce through a scoped integration.",
+          "The team spends its time on the prompts, the review rules and the permissions, which is exactly where the risk and the value are.",
+        ],
+      },
+      {
+        heading: "Five steps to run Claude agents on AWS safely",
+        paragraphs: [
+          "A practical starting plan for teams already using AWS.",
+        ],
+        figure: { src: "/insights/aws-claude-agent-plan.jpg", alt: "Five steps to run Claude agents on AWS safely", caption: "Five steps for running Claude agents on Amazon Bedrock safely.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Is our data used to train Claude? AWS operates the service and processes the data under its terms. Check the current Bedrock data terms for your account and region before using sensitive data.",
+          "Is there a South African AWS region? Yes, AWS has a Cape Town region. Check which Bedrock and Managed Agents features are available there, as preview services launch in selected regions first.",
+          "How does this compare with Agentforce? They work well together. Agentforce runs agents inside Salesforce; Claude on AWS suits long-running work across documents, code and systems, and can feed results into Salesforce.",
+          "When should we consider AI Factories? When regulation or policy means data cannot leave your own facilities, such as some banking, government or healthcare workloads.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Pick one long-running task, such as document review, that would suit an agent.",
+          "Set up a separate AWS account or project for agent experiments.",
+          "Write down which tools and data the agent needs, and nothing more.",
+          "Decide how results reach Salesforce or HubSpot, and with what access.",
+          "Agree how you will track cost, run time and actions during the pilot.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "AI Agents Are Getting Their Own ID Badges.",
+          "Run AI agents inside your own walls: self-hosted Claude Managed Agents.",
+          "F5 Is Paying US$700 Million to Keep AI Agents in Line.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team builds AI agents with Claude on AWS and connects them to Salesforce and HubSpot. We set up AWS accounts and permissions for agent tools, design scoped CRM integrations, and run AI Operations to watch cost, quality and risk.",
+          "If you want to try Claude Managed Agents on AWS with a real business task, we can help you plan and run a safe pilot. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "google-gemini-agent-minis-ai-coworkers",
+    title: "Google's Gemini Agent Goes Global With AI Coworkers Called Minis. Here Is How to Onboard Them Safely",
+    description: "Google has made its Gemini agent available to organisations of every size, with minis, AI coworkers that can have their own Workspace accounts, and a choice of Claude models. Here is what launched and six steps to onboard an AI coworker like a new hire.",
+    date: "2026-12-10",
+    image: "/insights/gemini-agent-minis.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Google says its Gemini agent is now available to organisations of every size worldwide. It can be used from the web, mobile, Google Workspace and Slack, runs continuously in the cloud, and connects to services such as BigQuery, Jira, Salesforce and SharePoint.",
+          "Alongside it come minis: specialised AI coworkers set up for a standing job or project. Personal minis work under the user's own identity; team minis get their own verified Workspace account, email address, Drive storage, Calendar access and cloud computer.",
+          "Administrators can also choose Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside the Gemini agent's controls, with OpenAI models due to enter preview soon. Both kinds of mini are in preview and rolling out over the next few days.",
+        ],
+      },
+      {
+        heading: "Onboarding an agent like a new hire",
+        paragraphs: [
+          "The most interesting part is how Google handles access. A team mini starts with no access to private data. People then grant it specific folders and threads, much like onboarding a new employee.",
+          "Each mini shows a visible agent badge, has a named human owner and is tracked in an agent registry. Access follows least privilege, and a person must approve sensitive actions.",
+          "This matches the direction across the industry. Salesforce has just given agents their own identities and scoped access, and Microsoft is previewing Agent ID. Agents are becoming accountable team members, not hidden helpers.",
+        ],
+      },
+      {
+        heading: "Why model choice matters",
+        paragraphs: [
+          "Being able to choose Claude inside Google's tools means teams can use the model that suits each task without moving to another platform.",
+          "For companies already using Claude through AWS or directly, it also means one set of skills and prompts can travel further. The important thing is to keep the same rules for data and approvals whichever model runs the work.",
+        ],
+      },
+      {
+        heading: "A scenario: the sales operations mini",
+        paragraphs: [
+          "Imagine a sales operations team that sets up a team mini to prepare weekly pipeline reports from Salesforce and share them in a Workspace folder.",
+          "On day one, it has no access. The team grants read access to the reporting data in Salesforce and one shared folder. Sending reports outside the team needs a manager's approval.",
+          "A month later, the mini saves the team several hours a week, its owner reviews its work monthly, and nobody worries about what else it can see.",
+        ],
+      },
+      {
+        heading: "Onboard an AI coworker like a new hire",
+        paragraphs: [
+          "These six steps work for Google minis, Agentforce agents, Copilot agents or any AI assistant your teams use.",
+        ],
+        figure: { src: "/insights/ai-coworker-onboarding.jpg", alt: "Onboard an AI coworker like a new hire", caption: "Six steps to onboard an AI coworker safely.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Do we need Google Workspace to use minis? Yes, minis live in Google Workspace and Google's agent tools. Companies on Microsoft 365 have similar options through Copilot.",
+          "Can a mini work with Salesforce? The Gemini agent connects to Salesforce among other services. Use a scoped integration and give it only the access its job needs.",
+          "Who is accountable for what a mini does? Its named human owner. Make sure every AI coworker has one, and that they review its work.",
+          "How does this fit POPIA? Start minis with no access, grant only what is needed, keep records of what they do, and require approval before sharing personal information.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Pick one repeatable team task an AI coworker could own.",
+          "Name the person who will own and review it.",
+          "List the folders, systems and data it needs, and nothing more.",
+          "Decide which actions need human approval.",
+          "Tell the team how to recognise and report on the AI coworker's work.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "AI Agents Are Getting Their Own ID Badges.",
+          "Claude Agents Now Run Inside AWS.",
+          "Slack says half of messages now come from apps and agents.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team helps companies roll out AI coworkers across Google Workspace, Microsoft 365, Salesforce and HubSpot. We design roles, access, approvals and AI Operations so agents are useful, accountable and safe.",
+          "If you are planning to introduce AI coworkers to your teams, we can help you choose the first tasks and set the rules. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "doordash-ai-assisted-breach-lessons",
     title: "DoorDash Was Breached With Help From AI Tools. What Every Company Holding Customer Data Should Do Now",
     description: "DoorDash says attackers used AI tools in a breach that exposed customer names, phone numbers, emails and delivery addresses. AI-assisted intrusions are now showing up in breach reports every week. Here is what changed and seven defences to put in place.",
