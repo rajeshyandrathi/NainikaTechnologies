@@ -15,6 +15,252 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "ey-survey-99-percent-ai-agent-issues",
+    title: "99% of Companies Using AI Agents Hit an Issue Last Year. Only 6% Have Real Control",
+    description: "A new EY survey of 1,754 senior leaders found almost every company using AI agents reported an issue or near miss, 41% let agents make or approve material decisions, and only 6% have a full chain of control. Here is what it means and how to build that control.",
+    date: "2026-12-11",
+    image: "/insights/ey-ai-agent-issues.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "EY surveyed 1,754 senior leaders, nearly all in the C-suite, at organisations with revenue or budgets of at least US$250 million. The work was done with Oxford Economics.",
+          "Almost all organisations using AI agents, 99%, reported at least one issue or near miss that needed someone to step in during the past year. That includes wrong actions caught before they had an effect.",
+          "At the same time, 41% let agents make or approve material business decisions, but only 6% have what EY calls an agentic chain of control across most or all of their agents.",
+        ],
+      },
+      {
+        heading: "What EY counts as an agent issue",
+        paragraphs: [
+          "EY defines an agent error broadly: any unintended, incorrect, unusual, out-of-bounds, unauthorised or policy-breaking action by an AI agent.",
+          "More than half of organisations, 53%, reported an issue with possible consequences such as data exposure, privacy breaches or risks to intellectual property.",
+          "The survey did not measure how serious each issue was. But the pattern is clear: agents are being trusted with real decisions faster than companies are building the controls to watch them.",
+        ],
+      },
+      {
+        heading: "Control and value go together",
+        paragraphs: [
+          "The most useful finding is about value. Among organisations with an agentic chain of control, 64% reported time or cost savings from AI agents, compared with 39% of those without one.",
+          "EY is careful to call this a link, not proof that the controls caused the savings. But it matches what we see in practice: companies that can see, limit and fix what their agents do are more willing to give them real work, and get more back.",
+          "Experts quoted alongside the survey suggest focusing on narrow, deep workflows, using tiered risk-based governance, limiting access, giving every agent decision a clear owner, and moving from a person in the loop to a person on the loop only as accuracy settles.",
+        ],
+      },
+      {
+        heading: "A scenario: the discount agent nobody was watching",
+        paragraphs: [
+          "Imagine a B2B company that lets a Salesforce agent approve small discounts to speed up deals. It works well for months.",
+          "Then a pricing change goes live and the agent starts approving discounts on a new product line where margins are thin. Nobody notices for three weeks, because the agent's approvals look just like a manager's in the reports.",
+          "With a chain of control, the agent would have its own identity, a cap on discount size, an alert when approval volumes jumped, and a simple way to reverse its approvals. The issue would have been a near miss, not a margin problem.",
+        ],
+      },
+      {
+        heading: "Build an agentic chain of control",
+        paragraphs: [
+          "These six steps work across Salesforce, HubSpot, Microsoft, Google and custom agents.",
+        ],
+        figure: { src: "/insights/agentic-chain-of-control.jpg", alt: "Build an agentic chain of control", caption: "Six steps to build a chain of control over AI agents.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions leaders are asking",
+        paragraphs: [
+          "Does 99% mean agents are unreliable? Not necessarily. Many issues were caught before they did harm. It means agents need monitoring like any new team member.",
+          "Which decisions should agents make on their own? Start with low-risk, reversible, high-volume decisions. Keep people in charge of anything involving large sums, legal terms or sensitive personal information.",
+          "What is the first control to add? A register of every agent with an owner and a list of what it can do. You cannot control what you cannot see.",
+          "How does this connect to POPIA? If an agent processes personal information, you need to know what it did, why, and how you would fix a mistake. A chain of control gives you that record.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List every agent that can make or approve a business decision.",
+          "Name an owner for each and write down its limits.",
+          "Check whether agent actions are visible separately from human actions.",
+          "Add one alert for unusual volumes or values.",
+          "Write down how you would reverse a wrong action from each agent.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "AI Agents Are Getting Their Own ID Badges.",
+          "F5 Is Paying US$700 Million to Keep AI Agents in Line.",
+          "CrowdStrike Is Buying a Flight Recorder for AI Agents. Who Runs Yours?",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team builds and runs AI agents on Salesforce Agentforce, HubSpot and custom platforms with a chain of control built in: agent registers, scoped identities, limits, alerts, rollback plans and monthly value reviews through our AI Operations service.",
+          "If your agents already make decisions, we can review your controls and close the biggest gaps first. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "retail-breach-wave-data-minimisation-popia",
+    title: "A Wave of Retail Breaches Is Forcing a Rethink of How Much Customer Data to Keep",
+    description: "After customer data was stolen from Woolworths, David Jones and others in Australia within days, the government is pushing data minimisation and a right to erasure. Here is what changed, why old data is still risk, and six steps to hold less customer data under POPIA.",
+    date: "2026-12-11",
+    image: "/insights/privacy-wave-data-minimisation.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Australia has had a run of major breaches in a matter of days. After Woolworths Group disclosed that a customer database holding about 14 million records had been accessed, department store David Jones said customer names and emails had been taken in a separate attack, without financial data. A regional bank and other firms have also reported incidents.",
+          "Prime Minister Anthony Albanese has flagged a new tranche of privacy laws aimed at reducing how much data is collected and stored about Australians.",
+          "The draft reforms include requiring businesses to collect and use only information that is reasonably necessary, stronger rules on data security and breach response, and a right to ask large digital platforms to erase personal information.",
+        ],
+      },
+      {
+        heading: "Why old data is still risk",
+        paragraphs: [
+          "One of the most striking stories from the Woolworths breach came from a former customer. She had stopped shopping there and believed her data was gone, but she was told her details were among those likely accessed.",
+          "A consumer group found that when a customer asked to close her loyalty account, Woolworths said it could not delete the account and would keep certain information as required or permitted by law.",
+          "Privacy experts made the point plainly: holding less unnecessary personal information means there is less for an attacker to steal. Data you no longer need is not harmless. It is risk you are still carrying.",
+        ],
+      },
+      {
+        heading: "What this means in South Africa",
+        paragraphs: [
+          "South Africa already has much of this in law. POPIA requires that personal information is collected for a specific purpose, limited to what is needed, and not kept longer than necessary, with some exceptions.",
+          "In practice, many companies still keep old leads, closed accounts and inactive contacts in their CRM and marketing tools for years, often in several copies.",
+          "The Australian wave is a reminder that regulators and customers will ask why you still had the data, not only how it was stolen.",
+        ],
+      },
+      {
+        heading: "A scenario: the ten-year marketing list",
+        paragraphs: [
+          "Imagine a South African insurer with a marketing database going back ten years. It holds 800,000 contacts, of whom only 150,000 have engaged in the last three years. The rest are old leads, lapsed customers and duplicates.",
+          "An attacker gets into the marketing platform through a stolen agency login and exports everything. The insurer now has to notify hundreds of thousands of people it had not spoken to in years.",
+          "With a retention rule that removed or anonymised inactive contacts after three years, the breach would have been a fraction of the size, and far easier to explain to the Information Regulator.",
+        ],
+      },
+      {
+        heading: "Six steps to hold less customer data",
+        paragraphs: [
+          "These steps apply to Salesforce, HubSpot, Marketo and any system that holds customer data.",
+        ],
+        figure: { src: "/insights/data-minimisation-steps.jpg", alt: "Six steps to hold less customer data", caption: "Six steps to reduce how much customer data you hold under POPIA.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Does POPIA require us to delete old data? It says you should not keep personal information longer than needed for its purpose, unless the law or another valid reason requires it. Set and document retention periods.",
+          "What about data we might use one day? Keeping data just in case is hard to justify. If you cannot name a current purpose, it is usually a risk, not an asset.",
+          "Is anonymising enough? Properly anonymised data is no longer personal information, but weak anonymisation can be reversed. Get it right or delete.",
+          "Where do we start? With your largest and oldest data: marketing lists, closed accounts and inactive leads.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Count inactive contacts in your CRM and marketing tools.",
+          "Agree a retention period for leads, closed accounts and old customers.",
+          "Find fields you collect but never use, and stop collecting them.",
+          "Check how a customer's deletion request is handled, including backups and copies.",
+          "Name one owner for customer data retention.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "A Loyalty Database Breach Puts 14 Million Records at Risk.",
+          "Your Website May Be Leaking Customer Data to Advertisers.",
+          "FNB's R1 Million POPIA Fine and the Standard Bank Breach.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team helps companies clean, reduce and govern customer data in Salesforce, HubSpot and Marketo. We map what you hold, set retention and deletion rules, automate clean-up of inactive records, and align it all with POPIA.",
+          "If your CRM or marketing database has grown for years without a clean-up, we can help you cut the risk quickly. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "claude-duet-proactive-ai-agent-work",
+    title: "Claude Duet Is a Proactive AI Agent That Works While You Are Away. Here Is How to Use It Safely",
+    description: "Anthropic's Claude Duet watches your connected apps, picks up work in the background and asks before it sends, pays, signs or deletes anything. Here is what it does, who it is for, and five rules before you hand it real work.",
+    date: "2026-12-11",
+    image: "/insights/claude-duet-proactive-agent.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Anthropic has launched Claude Duet, a proactive AI agent for work, and moved it out of research preview.",
+          "Claude Duet watches connected apps such as email, calendar and invoices, sends a morning brief, and does work in the background on its own cloud computer, even when your devices are off.",
+          "Its key guardrail is approval. It asks before it sends a message, makes a payment, signs a document or deletes information. Anthropic says it can work with more than 6,000 connectors and plugins in the Claude ecosystem.",
+        ],
+      },
+      {
+        heading: "Why proactive agents are different",
+        paragraphs: [
+          "Most AI tools wait for you to ask. A proactive agent looks for work that needs attention and starts on it, more like a chief of staff than a chatbot.",
+          "That is powerful for founders, managers and small business owners who spend hours on follow-ups, scheduling, chasing invoices and preparing for meetings.",
+          "It also changes the risk. An agent that acts without being asked needs clear limits on what it can see and do, and people need to treat every approval request as a real decision.",
+        ],
+      },
+      {
+        heading: "Where it fits with business systems",
+        paragraphs: [
+          "Claude Duet is a personal work agent. It is different from business agents such as Agentforce in Salesforce or Breeze in HubSpot, which run inside company systems with company rules.",
+          "Many teams will use both: a personal agent that handles an individual's inbox and calendar, and business agents that handle customer, sales and service processes.",
+          "The important thing is to keep the line clear. Customer data and company processes should be handled by agents governed by company policy, not by whatever personal tools staff connect on their own.",
+        ],
+      },
+      {
+        heading: "A scenario: the founder's Monday",
+        paragraphs: [
+          "Picture a founder of a ten-person consultancy. On Monday morning, Claude Duet has already sent a brief: three invoices are overdue, a client asked to move a meeting, and a proposal is due Wednesday.",
+          "It has drafted reminder emails for the invoices and a reply offering two new meeting times, and started an outline for the proposal from last month's notes. Nothing goes out until the founder approves it.",
+          "An hour of admin becomes ten minutes of review. The founder still decides what is sent, to whom and when.",
+        ],
+      },
+      {
+        heading: "Five rules before you hand work to a proactive agent",
+        paragraphs: [
+          "These apply to Claude Duet and any other proactive agent.",
+        ],
+        figure: { src: "/insights/proactive-agent-rules.jpg", alt: "Five rules before you hand work to a proactive agent", caption: "Five rules for using a proactive AI agent safely.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions people are asking",
+        paragraphs: [
+          "Is Claude Duet the same as Claude? It runs on Claude, but it is a separate app built to work proactively in the background rather than only answering questions.",
+          "Can it make payments on its own? No. It asks for approval before sending, paying, signing or deleting.",
+          "Should companies let staff connect work accounts? Set a clear policy first. Decide which apps may be connected, what data may be used, and who approves it.",
+          "How does it relate to POPIA? If a personal agent processes customer personal information, the company is still responsible. Keep customer data in governed business systems wherever possible.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List the routine admin tasks that eat most of your week.",
+          "Pick one low-risk task to try with a proactive agent.",
+          "Decide which apps you are comfortable connecting, and which you are not.",
+          "Write a short policy for staff on personal AI agents and work data.",
+          "Review what the agent did at the end of the week.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Claude Agents Now Run Inside AWS.",
+          "Google's Gemini Agent Goes Global With AI Coworkers Called Minis.",
+          "99% of Companies Using AI Agents Hit an Issue Last Year.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team helps companies use Claude and other AI agents productively and safely. We write AI usage policies, set up approved connectors, build business agents in Salesforce and HubSpot, and design the line between personal and company agents.",
+          "If your team is starting to use proactive agents, we can help you set the rules before habits form. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ai-agents-own-identity-salesforce-google-microsoft",
     title: "AI Agents Are Getting Their Own ID Badges. What Salesforce, Google and Microsoft Just Changed",
     description: "Salesforce launched Agent Identity and Agent Memory, Google gave its team agents their own Workspace accounts, and Microsoft is previewing Agent ID. Here is why agents are getting identities of their own, the risks to watch, and six steps to put in place.",
