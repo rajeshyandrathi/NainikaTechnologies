@@ -15,6 +15,252 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "chatgptforce-salesforce-inside-chatgpt",
+    title: "Salesforce Now Works Inside ChatGPT. What ChatGPTforce Means for Sales and RevOps Teams",
+    description: "Salesforce and OpenAI launched ChatGPTforce, bringing Sales, Revenue and Marketing Cloud into ChatGPT with voice, proactive agents and existing Salesforce permissions. Here is what it does, what is still coming, and six steps before you switch it on.",
+    date: "2026-12-13",
+    image: "/insights/chatgptforce-salesforce-openai.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Salesforce and OpenAI have expanded their partnership with ChatGPTforce, which brings Salesforce into ChatGPT.",
+          "An enhanced Salesforce plugin for ChatGPT is available now. It adds hands-free voice and skills for Sales Cloud, Revenue Cloud and Marketing Cloud, and connects through Salesforce's new MCP server. Teams can review pipeline, prepare for meetings, update records by voice, build quotes, launch campaigns and explore Tableau data.",
+          "OpenAI's proactive agents, called dots, can keep working between conversations: watching key accounts, flagging risks and checking in when approval is needed. All of this runs under existing Salesforce permissions and approvals.",
+        ],
+      },
+      {
+        heading: "What else was announced",
+        paragraphs: [
+          "Teams can message and assign work to dots in Slack, and voice in Slackbot is due to reach eligible workspaces in early 2027.",
+          "A MuleSoft MCP Bridge, available now, turns existing APIs into governed MCP connections for ChatGPT, with IT deciding which systems agents can reach.",
+          "Salesforce also connected Data 360 conversion signals to OpenAI's ads platform, with audience building to follow. The announcement gives no pricing; access depends on plan and workspace, and some features are still in development.",
+        ],
+      },
+      {
+        heading: "Why this matters for sales and RevOps",
+        paragraphs: [
+          "For many sellers, the CRM has always felt like extra admin. Updating records by voice after a call, or asking ChatGPT to prepare for a meeting from Salesforce data, removes much of that friction.",
+          "For RevOps teams, the bigger change is that work will increasingly happen outside the Salesforce screen. Data quality, permissions and approval rules become even more important, because they now control what happens in ChatGPT and Slack too.",
+          "It also fits a wider pattern. Salesforce has given agents their own identities, HubSpot is rebuilding around AI agents, and Claude and Gemini can reach CRM data. Your CRM is becoming the system of record that many AI tools work from.",
+        ],
+      },
+      {
+        heading: "A scenario: the voice update that went wrong",
+        paragraphs: [
+          "Imagine a sales rep driving between meetings who tells ChatGPT to move a deal to Closed Won and update the amount. The rep has edit rights to every opportunity in the region because of an old permission set.",
+          "ChatGPT updates the wrong opportunity with a similar name, and the forecast jumps. Nobody notices until the weekly pipeline review.",
+          "With tighter permissions, validation rules on stage changes and an approval step for large amount changes, the update would have been blocked or flagged. The AI did what it was told; the Salesforce setup decided how much damage a mistake could do.",
+        ],
+      },
+      {
+        heading: "Six steps before you switch on Salesforce in ChatGPT",
+        paragraphs: [
+          "Most of these are standard Salesforce hygiene, but they matter far more once AI can act for your users.",
+        ],
+        figure: { src: "/insights/chatgptforce-readiness.jpg", alt: "Six steps before you switch on Salesforce in ChatGPT", caption: "Six steps to prepare Salesforce for use inside ChatGPT.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions Salesforce customers are asking",
+        paragraphs: [
+          "Is ChatGPTforce safe for customer data? It runs under existing Salesforce permissions and approvals, so it is only as safe as those settings. Review them first.",
+          "Does this replace Agentforce? No. Agentforce runs agents inside Salesforce. ChatGPTforce brings Salesforce into ChatGPT and Slack. Many companies will use both.",
+          "Do we need MuleSoft? Only if you want ChatGPT to reach other systems through your existing APIs. The MCP Bridge lets IT control which ones.",
+          "How does this fit POPIA? Check what personal information users and agents can see, and make sure actions are logged. Decide which data may be used in ChatGPT under your agreements with OpenAI.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Review sales and marketing permission sets for edit and delete rights.",
+          "Check validation rules and approvals for stage, amount and discount changes.",
+          "Clean duplicate accounts and opportunities in one region.",
+          "Decide which team will pilot Salesforce in ChatGPT.",
+          "Agree how you will measure time saved and data quality.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "AI Agents Are Getting Their Own ID Badges.",
+          "Salesforce Posts Record Revenue as Agent Work More Than Doubles.",
+          "Bring Your Own AI Agent Is Coming to Work in 2027.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team prepares Salesforce for AI: permission reviews, validation and approval rules, data clean-up and MCP access design. We set up Salesforce in ChatGPT, Agentforce and Slack together, and run AI Operations once they are live.",
+          "If you want to try ChatGPTforce with a sales or RevOps team, we can help you plan a safe pilot. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "third-party-vendor-breaches-ryanair-hashicorp",
+    title: "Your Suppliers Are Now Your Biggest Breach Risk. Lessons From Ryanair, HashiCorp and Samsung",
+    description: "Ryanair passenger data was exposed through payment provider APEXX, HashiCorp's HCP Terraform breach put customers' cloud keys at risk, and a contractor's token exposed Samsung files. Here is why third-party risk keeps growing and seven steps to cut it.",
+    date: "2026-12-13",
+    image: "/insights/third-party-breaches.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Ryanair says a data breach at third-party payment service APEXX affected the personal information of about 500,000 passengers. It says no payment information was accessed.",
+          "HashiCorp disclosed unauthorised access to HCP Terraform, a service many companies use to manage their cloud infrastructure, and suspended it. It later said a small subset of customers were affected, but did not disclose how the attackers got in or what data was taken.",
+          "In a separate case, a contractor's access token reportedly exposed tens of gigabytes of Samsung's internal files. Three different companies, one common thread: the way in was a supplier, a service or a contractor.",
+        ],
+      },
+      {
+        heading: "Why third-party risk keeps growing",
+        paragraphs: [
+          "Modern businesses run on suppliers: payment providers, cloud platforms, marketing tools, call centres, agencies and contractors. Each one may hold your customer data or keys to your systems.",
+          "When a supplier is breached, your customers are affected even though your own systems were never touched. Ryanair made exactly that point about its own systems, but customers still had to be told.",
+          "Earlier attacks on airlines and other companies came through third-party customer platforms and call centres. Attackers have learned that the easiest way into a well-defended company is often through someone it trusts.",
+        ],
+      },
+      {
+        heading: "Where CRM and marketing fit",
+        paragraphs: [
+          "Customer data in Salesforce, HubSpot and Marketo is usually connected to many other tools: enrichment services, email platforms, payment providers, survey tools, agencies and AI apps.",
+          "Each connection often uses a token or key with broad access that nobody reviews. When one of those vendors is breached, the attacker may be able to reach your CRM through it.",
+          "The HCP Terraform case adds another layer. Tools that manage infrastructure can hold the keys to everything else. If those keys leak, attackers can reach systems far beyond the original vendor.",
+        ],
+      },
+      {
+        heading: "A scenario: the survey tool nobody remembered",
+        paragraphs: [
+          "Imagine a South African retailer that connected a customer survey tool to Salesforce three years ago. The integration has read access to all contacts, and the token never expires.",
+          "The survey vendor is breached. Attackers use its stored tokens to pull contact data from several of its customers' CRMs, including the retailer's.",
+          "The retailer must now notify customers about a breach at a company most of them have never heard of. With a short-lived token, field-level limits and a vendor review that removed the unused integration, there would have been nothing to take.",
+        ],
+      },
+      {
+        heading: "Seven steps to cut third-party data risk",
+        paragraphs: [
+          "These steps work for any vendor, app or integration that touches your customer data.",
+        ],
+        figure: { src: "/insights/vendor-risk-steps.jpg", alt: "Seven steps to cut third-party data risk", caption: "Seven steps to reduce data risk from suppliers and integrations.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions companies are asking",
+        paragraphs: [
+          "Are we responsible for a vendor's breach under POPIA? Yes. As the responsible party, you must make sure operators processing personal information for you have proper security, and you must notify the Information Regulator and affected people when a breach happens.",
+          "How often should we review vendors? At least once a year for every vendor with customer data, and whenever a vendor changes how it works with you.",
+          "What should a vendor contract include? Security duties, breach notification times, limits on data use, deletion at the end of the contract and POPIA terms.",
+          "How do we find forgotten integrations? Review connected apps, API users and OAuth tokens in Salesforce, HubSpot and Marketo. Anything nobody can explain should be switched off.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List every vendor and integration connected to your CRM and marketing tools.",
+          "Switch off integrations nobody uses, and rotate old tokens and keys.",
+          "Check what fields each remaining integration can reach, and reduce them.",
+          "Confirm breach notification terms in contracts with your key vendors.",
+          "Prepare a customer message template for a vendor breach.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "DoorDash Was Breached With Help From AI Tools.",
+          "A Wave of Retail Breaches Is Forcing a Rethink of How Much Customer Data to Keep.",
+          "Your Website May Be Leaking Customer Data to Advertisers.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team reviews and secures the integrations around Salesforce, HubSpot and Marketo. We find forgotten connected apps, reduce access, rotate tokens, set up alerts on vendor access, and help you build POPIA-ready vendor and breach processes.",
+          "If you are not sure which vendors can reach your customer data today, we can find out quickly with an integration review. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "bring-your-own-ai-agent-2027",
+    title: "Bring Your Own AI Agent Is Coming to Work in 2027. How to Get Ready",
+    description: "Salesforce expects employees to bring personal AI agents to work in 2027, much as they brought their own phones a decade ago. Here is why it matters, what the risks are, and the six parts of a bring-your-own-agent policy.",
+    date: "2026-12-13",
+    image: "/insights/bring-your-own-ai-agent.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Salesforce expects employees to bring their own personal AI agents into the workplace in 2027, connecting them to work applications and letting them act on their behalf. It compares the shift to the bring-your-own-device wave of the early 2000s.",
+          "Agents are multiplying fast. According to Salesforce's Agentic Enterprise Index, the average number of activated agents per organisation rose from 5 in early 2025 to 13 by April 2026, and the average number of distinct agent skills grew from 2 to 6.",
+          "The question for every company is the same one it faced with personal phones: how do you control what these tools can reach and do with company data?",
+        ],
+      },
+      {
+        heading: "What can go wrong",
+        paragraphs: [
+          "Agents can drift from their instructions during long, multi-step tasks. Salesforce calls this context rot or context drift.",
+          "They can also break company rules. Salesforce's example is an agent offering a 20% discount when policy caps it at 15%.",
+          "Governance makes a measurable difference. Organisations with below-average governance were nearly twice as likely, 32% against 18%, to find out an agent had gone outside its limits only after a serious error.",
+        ],
+      },
+      {
+        heading: "Salesforce's advice",
+        paragraphs: [
+          "Salesforce recommends putting a harness of software controls, data connections, permissions and monitoring around agents, so they follow business rules whatever the model produces.",
+          "It also recommends keeping an inventory of agents, monitoring their data access and costs, assessing performance, and choosing models by task complexity, cost and data residency.",
+          "Salesforce frames 2026 as the year companies built agents and 2027 as the year they monitor and optimise them. Personal agents arriving through the side door make that monitoring even more important.",
+        ],
+      },
+      {
+        heading: "A scenario: the helpful personal agent",
+        paragraphs: [
+          "Imagine a sales manager who connects a personal AI agent to her work email and CRM so it can chase follow-ups while she travels.",
+          "The agent sees a customer asking for a better price and, trying to help, replies offering a 20% discount it found in an old email thread. Company policy caps discounts at 15%, but that rule lives only in a PDF, not in any system the agent checks.",
+          "With a bring-your-own-agent policy, the agent would connect only through an approved, logged route, the discount cap would be enforced in the CRM, and any offer above it would need approval.",
+        ],
+      },
+      {
+        heading: "Six parts of a bring-your-own-agent policy",
+        paragraphs: [
+          "Write the policy now, before personal agents quietly connect to your systems.",
+        ],
+        figure: { src: "/insights/byoa-policy-steps.jpg", alt: "Six parts of a bring-your-own-agent policy", caption: "The six parts of a bring-your-own-agent policy.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions leaders are asking",
+        paragraphs: [
+          "Should we ban personal AI agents? Bans rarely work for long. It is usually better to approve a few tools, set clear rules and give staff a safe way to use them.",
+          "Who is responsible when a personal agent makes a mistake? The employee who set it up and the company both carry risk. Make ownership clear in the policy.",
+          "How do we enforce business rules on agents we did not build? Put the rules in your systems, such as discount limits, approvals and permissions, so they apply to any agent or person.",
+          "What about POPIA? Personal agents processing customer data on behalf of the company still fall under POPIA. Limit the data they can reach and keep records of what they do.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Ask teams which personal AI tools and agents they already use for work.",
+          "Choose a short list of approved tools and accounts.",
+          "Move your most important business rules, such as discount caps, into systems, not documents.",
+          "Decide how personal agents may connect to email, CRM and files.",
+          "Draft a one-page bring-your-own-agent policy and share it.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Claude Duet Is a Proactive AI Agent That Works While You Are Away.",
+          "99% of Companies Using AI Agents Hit an Issue Last Year.",
+          "AI Agents Are Getting Their Own ID Badges.",
+        ],
+      },
+      {
+        heading: "How Nainika can help",
+        paragraphs: [
+          "Nainika's Team helps companies prepare for AI agents of every kind: approved tools, connection rules, CRM permissions and approval flows that enforce business rules on any agent, plus monitoring and AI Operations.",
+          "If personal AI agents are already showing up in your teams, we can help you write the policy and build the controls. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ey-survey-99-percent-ai-agent-issues",
     title: "99% of Companies Using AI Agents Hit an Issue Last Year. Only 6% Have Real Control",
     description: "A new EY survey of 1,754 senior leaders found almost every company using AI agents reported an issue or near miss, 41% let agents make or approve material decisions, and only 6% have a full chain of control. Here is what it means and how to build that control.",
