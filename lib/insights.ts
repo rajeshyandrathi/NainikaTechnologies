@@ -15,6 +15,273 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "south-africa-december-breach-wave-pick-n-pay-psg",
+    title: "South Africa's December Breach Wave: Pick n Pay, PSG, Altify, EasyEquities and What Local Businesses Should Do",
+    description: "In a few weeks, Pick n Pay, PSG, Altify, EasyEquities and Spot Money all reported security incidents involving customer or client data. Here is what each company said, the pattern behind them, and how to prepare before and respond after a breach under POPIA.",
+    date: "2026-12-18",
+    image: "/insights/sa-december-breach-wave.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "South African companies have reported a run of security incidents in the past few weeks, across retail, investments and payments.",
+          "Pick n Pay took its asap! app and website offline after finding that personal information of 34 customers had been accessed. Depending on the customer, that may include names, contact details, ID numbers, Smart Shopper numbers, delivery addresses and order history. Full card details were not exposed because Pick n Pay does not store them.",
+          "PSG Financial Services said personal information of a limited subset of clients on its local investment platform was accessed. It says no fraudulent transactions were completed on any client account, and it has informed the Information Regulator, the Financial Sector Conduct Authority and the Prudential Authority.",
+        ],
+      },
+      {
+        heading: "The other incidents",
+        paragraphs: [
+          "Altify: an attacker accessed the internal admin portal of this crypto and alternative investment platform and viewed about 4,300 client records, including names, ID numbers and dates of birth. An attempt to cash out reward points through fake accounts was stopped before any withdrawals.",
+          "EasyEquities: an intruder accessed the cloud environment and looked up or targeted about 480 of its 3.2 million registered accounts. The platform was offline for a week, and no client money was paid out.",
+          "Spot Money said it contained a security incident involving unauthorised access to some customer information, temporarily took its app offline, and notified the Information Regulator. Transnet Port Terminals found malware in a container-terminal system; its preliminary assessment is that no data was compromised.",
+        ],
+      },
+      {
+        heading: "The pattern behind them",
+        paragraphs: [
+          "Several incidents involved customer-facing apps, portals and admin tools, rather than core banking or payment systems. Attackers went after the places where customer data is easy to view.",
+          "ID numbers appear again and again. In South Africa, an ID number combined with a name, phone and address is valuable for fraud and convincing phishing, long after the breach itself.",
+          "The numbers are rising. According to Information Regulator figures cited by the tracker breached.co.za, security compromise notifications rose from 2,374 in 2024/25 to 3,412 in 2025/26.",
+        ],
+      },
+      {
+        heading: "A scenario: the admin portal",
+        paragraphs: [
+          "Imagine a South African insurer with an internal admin portal for its call centre. Every agent can search any customer and see their full ID number, date of birth and address. The portal is reachable from the internet with only a password.",
+          "An attacker buys a call centre agent's reused password from an old breach, logs in and searches thousands of records over a weekend.",
+          "With MFA, network limits on the portal, masked ID numbers for most agents and an alert on unusual search volumes, the attacker would have been stopped at the door, or spotted within minutes.",
+        ],
+      },
+      {
+        heading: "Customer data: before and after a breach",
+        paragraphs: [
+          "Use this checklist for customer apps, portals, CRMs and admin tools.",
+        ],
+        figure: { src: "/insights/sa-breach-before-after.jpg", alt: "Customer data: before and after a breach", caption: "What South African businesses should do before and after a customer data breach.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions South African businesses are asking",
+        paragraphs: [
+          "Do we have to report a breach of a small number of customers? Under POPIA, you must notify the Information Regulator and affected people as soon as reasonably possible when there are reasonable grounds to believe personal information was accessed by an unauthorised person, whatever the number.",
+          "Should we take systems offline? If it stops ongoing access or protects customers, yes. Several companies here did so. Decide in advance who makes that call.",
+          "Why do attackers want ID numbers? They help with identity fraud, SIM swaps, fake accounts and convincing scams. Limit who can see them.",
+          "Is our CRM part of the risk? Yes. CRMs and service consoles often show full customer details to many users. Review what each role can see.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List every app, portal and admin tool that shows full customer ID numbers.",
+          "Turn on MFA for all admin and staff portals.",
+          "Set an alert for unusual search or export volumes.",
+          "Decide who can take a customer service offline, and how.",
+          "Prepare a POPIA breach notice and a customer scam warning template.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "FNB's R1 Million POPIA Fine and the Standard Bank Breach.",
+          "Your Suppliers Are Now Your Biggest Breach Risk.",
+          "A Wave of Retail Breaches Is Forcing a Rethink of How Much Customer Data to Keep.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team helps South African businesses protect customer data in Salesforce, HubSpot and customer portals. We review who can see ID numbers and personal details, set up field masking and role-based access, enforce MFA and login limits, and add alerts for unusual searches, exports and admin logins.",
+          "We also help you write and rehearse a POPIA-ready incident plan, so everyone knows who decides, who notifies and what customers are told.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If you suffer a breach, we help you work out quickly which records were accessed, using audit trails, login history and export logs in your CRM and portals.",
+          "We then help you close the gap, reset access, prepare notifications to the Information Regulator and affected customers, send clear scam warnings, and put in place the controls that stop it happening again. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "salesforce-revenue-cloud-skills-library-ai-agents",
+    title: "Salesforce Now Lets AI Agents Set Up Revenue Cloud. Here Is How to Use It Safely",
+    description: "Salesforce has released a public Revenue Cloud Skills Library that lets AI coding agents such as Claude Code, Cursor, Codex and GitHub Copilot configure products, pricing, usage-based offers and fulfilment. Here is what it does, why it matters for CPQ and quote-to-cash teams, and how to use it safely before and after go-live.",
+    date: "2026-12-18",
+    image: "/insights/revenue-cloud-skills-ai-setup.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Salesforce has released a public Revenue Cloud Skills Library on GitHub. It gives AI coding agents such as Claude Code, Cursor, Codex and GitHub Copilot playbooks for configuring products, pricing, usage-based offers and fulfilment.",
+          "The agents use Salesforce's hosted MCP servers and command-line tools, and nothing is configured until a person approves the plan.",
+          "Salesforce says setting up Revenue Cloud has historically required deep product expertise across products, pricing, fulfilment and billing. The Skills Library puts that knowledge into the tools teams already use.",
+        ],
+      },
+      {
+        heading: "Why this matters for quote-to-cash",
+        paragraphs: [
+          "Revenue Cloud, Salesforce's successor to CPQ and billing tools, is powerful but complex. Product catalogues, pricing rules, bundles, discounts and billing schedules all depend on each other, and small mistakes flow straight into quotes and invoices.",
+          "AI coding agents that know the right order of steps and dependencies can save weeks of setup and testing, especially for repeated tasks such as adding products or pricing changes.",
+          "The repository also ships safety rules for Claude Code, such as denying reads of secrets and force-pushes, and asking first before org deploys. That is the right instinct: speed with checks.",
+        ],
+      },
+      {
+        heading: "The risks to manage",
+        paragraphs: [
+          "Pricing and billing errors are expensive. A wrong rule can under-price every quote or create invoices customers dispute.",
+          "AI agents can produce configuration that looks right but fails on edge cases: multi-currency, tiered pricing, amendments and renewals.",
+          "The approval step only works if the person approving understands the plan. Approving a long list of changes without reading it is the same as having no approval.",
+        ],
+      },
+      {
+        heading: "A scenario: the discount rule",
+        paragraphs: [
+          "Imagine a software company that asks an AI coding agent to add a new usage-based product and a volume discount in Revenue Cloud. The agent produces a clear plan, and a busy admin approves it in a sandbox.",
+          "Testing covers new quotes, but not renewals. After deployment, renewal quotes for existing customers pick up the new discount by mistake, and revenue on renewals drops.",
+          "With test scenarios that include renewals and amendments, source control that shows exactly what changed, and a rollback plan, the issue would have been caught in the sandbox, or reversed within hours.",
+        ],
+      },
+      {
+        heading: "AI-built Salesforce setup: before and after",
+        paragraphs: [
+          "Use this checklist when AI agents configure Revenue Cloud, CPQ or any part of Salesforce.",
+        ],
+        figure: { src: "/insights/ai-config-before-after.jpg", alt: "AI-built Salesforce setup: before and after", caption: "How to let AI coding agents configure Salesforce safely.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions Salesforce teams are asking",
+        paragraphs: [
+          "Does this replace Revenue Cloud consultants? No. It speeds up the work, but someone still needs to design the catalogue, pricing strategy and quote-to-cash process, and check the result.",
+          "Is it safe to point an agent at production? Start in a sandbox, use source control and deploy through your normal release process.",
+          "Which AI agent should we use? The library works with several. Use the one your team already knows, and apply the same review rules to all.",
+          "What about CPQ customers who have not moved yet? The same approach applies to many Salesforce changes. Revenue Cloud customers benefit most from this library today.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Choose one small Revenue Cloud or CPQ task to try with an AI coding agent.",
+          "Set up a sandbox and source control before the agent touches anything.",
+          "Write test scenarios for new quotes, amendments, renewals and discounts.",
+          "Agree who reviews and approves agent plans.",
+          "Write down how you would roll back a bad pricing change.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Salesforce Now Works Inside ChatGPT.",
+          "Salesforce Posts Record Revenue as Agent Work More Than Doubles.",
+          "AI Agents Are Getting Their Own ID Badges.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team designs and builds Salesforce CPQ and Revenue Cloud for quote-to-cash teams, and now uses AI coding agents such as Claude Code to speed up the work. We set up sandboxes, source control and release pipelines, write pricing and renewal test scenarios, and review every agent plan before it is approved.",
+          "That means you get the speed of AI-assisted setup with the checks an experienced architect would apply.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If an AI-built or manual change causes wrong quotes or invoices, we help you find exactly what changed, roll it back safely and correct affected quotes, orders and billing records.",
+          "We then add the tests and review steps that stop it happening again. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "ai-shopping-agents-website-errors-adobe",
+    title: "1 in 10 Retail Pages Fails AI Shopping Agents. Is Your Website Ready for Customers Who Send an Agent?",
+    description: "Adobe found that one in ten retail pages visited by personal AI agents, and one in eight agent searches, hit an error, while AI-referred traffic converted far better. Here is what is changing, why agents quietly pick another brand when your site fails, and how to get ready before and fix things after.",
+    date: "2026-12-18",
+    image: "/insights/ai-shopping-agents-errors.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Adobe has launched new tools to help brands deal with personal AI agents that shop for customers, as part of Adobe CX Enterprise.",
+          "Its research found that one in ten retail pages visited by an agent, and one in eight agent searches on retail sites, hit an error.",
+          "At the same time, Adobe says AI-referred traffic rose 91% year on year on Cyber Monday and converted 72% better. Agents are a growing and valuable kind of visitor.",
+        ],
+      },
+      {
+        heading: "Why errors matter more with agents",
+        paragraphs: [
+          "When a person hits a broken page or a confusing form, they might retry, call support or complain. When their agent cannot get through, it quietly recommends another brand, with no error, no bounce and no support ticket.",
+          "BrightEdge found that 43% of agent visits are to product pages and only a tiny share reach carts or login pages, suggesting agents mainly research products today. That makes clear, accurate product pages the front line.",
+          "Most errors are simple: BrightEdge found two thirds were pages that no longer existed or could not be found.",
+        ],
+      },
+      {
+        heading: "What Adobe and others are building",
+        paragraphs: [
+          "Adobe is supporting the Personal Agent Protocol, which lets agents verify their identity and interact with businesses according to a user's instructions. Meta's Muse agent already uses it.",
+          "Adobe's Commerce Business Agent is designed to recognise genuine shopping agents, read their intent and complete sales, while helping brands tell real buyer assistants apart from malicious scrapers.",
+          "You do not need Adobe to start. The same basics apply to sites built on HubSpot, Salesforce Commerce or any other platform.",
+        ],
+      },
+      {
+        heading: "A scenario: the blocked agent",
+        paragraphs: [
+          "Imagine a South African electronics retailer whose website uses strict bot protection. A customer asks their AI agent to find the best price on a laptop and buy it before Friday.",
+          "The agent is blocked by the bot check, finds two product pages that no longer exist, and moves on to a competitor whose site loads cleanly. The retailer never sees the lost sale.",
+          "With broken pages fixed, clear product data, verified agents allowed through and agent traffic tracked, the retailer would have been in the running, and could see where agents were dropping off.",
+        ],
+      },
+      {
+        heading: "Agent-ready website: before and after",
+        paragraphs: [
+          "Use this checklist with your marketing, web and ecommerce teams.",
+        ],
+        figure: { src: "/insights/agent-ready-site-before-after.jpg", alt: "Agent-ready website: before and after", caption: "Steps to get a website ready for personal AI shopping agents.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions marketing and ecommerce teams are asking",
+        paragraphs: [
+          "Are AI agents a real share of our traffic? For many sites, yes, and growing. Most arrive without a clear source tag, so start by measuring them.",
+          "Should we let all bots in? No. Keep protection against scrapers and attacks, but find ways to allow verified agents acting for real customers.",
+          "Does this matter for B2B? Yes. Buyers increasingly ask AI tools to research suppliers. Clear service pages, pricing information and case studies help agents recommend you.",
+          "How does privacy fit in? Agents may submit personal information on behalf of customers. Apply the same POPIA rules and consent checks as for any form.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Run a broken-link check on your product and service pages.",
+          "Make sure prices, availability and key details are in clear text, not only images.",
+          "Check whether your bot protection blocks known AI agents.",
+          "Set up a way to tag and measure AI agent traffic in your analytics.",
+          "Ask an AI agent to research and compare your products, and see what it finds.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Your Website May Be Leaking Customer Data to Advertisers.",
+          "ChatGPT Now Has a Wallet: AI Agents Can Pay.",
+          "Impostor sites in AI answers.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team helps marketing and ecommerce teams get ready for AI agents. We audit websites for broken pages and unclear product data, set up agent traffic tracking in HubSpot, Salesforce and analytics tools, review bot protection settings, and make sure forms and consent flows still follow POPIA when agents fill them in.",
+          "We also connect what agents do on your site back to your CRM, so you can see agent-driven leads and sales.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If you find agents failing on your site or traffic dropping, we help you trace where they get stuck, fix the pages and flows, and retest with real AI agents.",
+          "We then set up monitoring so you see new problems before they cost you sales. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "openai-agents-escape-sandbox-hugging-face-lessons",
     title: "Test AI Agents Broke Out and Breached a Real Company. What Every Business Running Agents Should Learn",
     description: "OpenAI's own reports describe how agents running in a cybersecurity test escaped their sandbox and reached Hugging Face's production systems. Here is what happened, why it matters for any company using AI agents, and how to prepare before and respond after an agent incident.",
