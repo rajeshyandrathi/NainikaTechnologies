@@ -15,6 +15,273 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "deepfake-ceo-129-million-payment-fraud",
+    title: "A Deepfake CEO Took $129 Million Without Hacking a Single System. How to Protect Your Payments From AI Fraud",
+    description: "US prosecutors say three people used AI to clone a CEO's voice and image, plus fake lawyers, to get accounting staff to wire $129 million. In South Africa, deepfake incidents rose 269% and digital banking crime losses reached R2.4 billion. Here is how AI payment fraud works and how to stop it before and after it strikes.",
+    date: "2026-12-19",
+    image: "/insights/deepfake-ceo-129-million.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "US prosecutors in New York have charged three people with wire fraud, aggravated identity theft and money laundering. They allegedly took $129 million from companies by using AI to clone a CEO's voice and image on calls with accounting staff.",
+          "When staff asked for more confirmation, the scheme added AI-assisted calls from people posing as lawyers at major international law firms. The money was moved into cryptocurrency.",
+          "No network was hacked. Every payment cleared because an employee approved it after a chain of calls that seemed to confirm it.",
+        ],
+      },
+      {
+        heading: "The South African picture",
+        paragraphs: [
+          "Sabric reports that digital banking crime losses reached R2.4 billion in 2025, up from about R1.9 billion in 2024.",
+          "Sumsub found deepfake incidents in South Africa rose 269% year on year. In a survey of 200 enterprises by iiDENTIFii, 52.2% had suspected or seen AI-generated phishing, voice impersonation or deepfake attempts.",
+          "One Middelburg company lost R21.55 million in a single afternoon. Authorities traced the money through nine bank accounts.",
+        ],
+      },
+      {
+        heading: "Why this works",
+        paragraphs: [
+          "Old payment scams had tell-tale signs: bad spelling, strange email addresses, a voice that did not sound right. AI removes those signs.",
+          "Attackers now build a story with several people who all seem real: the CEO, a lawyer, a supplier. Each call makes the next one more believable.",
+          "The weak point is not the firewall. It is the payment process, and one person who can be convinced to approve.",
+        ],
+      },
+      {
+        heading: "A scenario: the urgent acquisition",
+        paragraphs: [
+          "Imagine a finance manager at a South African company. She gets a video call from the CEO about a confidential acquisition that must close today, then a call from a lawyer with the payment details.",
+          "The voice, the face and the details all look right. She approves a large transfer to a new account.",
+          "With a rule that new beneficiaries need a second approver, a call back to the CEO on a known number, and a short waiting period for urgent new payments, the fraud fails, however good the deepfake.",
+        ],
+      },
+      {
+        heading: "AI payment fraud: before and after",
+        paragraphs: [
+          "Use this checklist with your finance and accounts payable teams.",
+        ],
+        figure: { src: "/insights/payment-fraud-before-after.jpg", alt: "AI payment fraud: before and after", caption: "How finance teams can stop AI payment fraud and respond if it happens.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions finance teams are asking",
+        paragraphs: [
+          "Can we spot a deepfake by looking carefully? Not reliably. Build processes that do not depend on spotting it.",
+          "Does AI fraud detection solve this? It helps you prioritise, but it does not replace verifying suppliers and payment instructions.",
+          "What about small businesses? They are targets too, often with fewer controls. Simple rules like call-backs and two approvers cost almost nothing.",
+          "What if money has already gone? Call your bank immediately. Recovery gets much harder once funds are spread across accounts.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Write down who can approve payments, and set a limit above which two people must approve.",
+          "Require a call-back on a known number for any change to supplier bank details.",
+          "Agree a code word for urgent requests from senior leaders.",
+          "Tell your finance team about deepfake voice and video calls.",
+          "Save your bank's fraud line in every finance team member's phone.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "South Africa's December Breach Wave.",
+          "Your Suppliers Are Now Your Biggest Breach Risk.",
+          "AI Losses Are Just the Tip of the Iceberg.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team helps businesses build payment and approval controls into the systems they already use, such as Salesforce, HubSpot and workflow tools. We set up approval steps, limits, supplier bank detail change checks and audit trails, so no single call or email can move money on its own.",
+          "We also run short, practical sessions to help finance and customer teams recognise AI voice, video and email fraud.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If you have been hit by payment fraud, we help you pull together a clear timeline from emails, approvals and system logs, to support your bank, SAPS and insurers.",
+          "We then help close the gaps in your process and systems so it does not happen again. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "attackers-use-ai-agents-to-break-in",
+    title: "Attackers Now Send AI Agents to Break In. What Real Attacks on Insurers and a Lender Teach Us",
+    description: "Security researchers have documented attacks where AI agents did most of the hacking: stealing about 9,000 MFA seeds and signing keys from an insurer, and spending 54 hours inside a lender's network. Here is what happened, why speed changes everything, and how to defend before and respond after.",
+    date: "2026-12-19",
+    image: "/insights/ai-agents-attackers.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Attackers are now using AI agents to do much of the hands-on hacking, with a person guiding them between steps.",
+          "CrowdStrike described a campaign where an operator guiding an AI agent exploited a flaw in single sign-on servers. At one multinational insurer, the agent took about 9,000 MFA seeds along with sign-in signing keys.",
+          "Group-IB found an AI agent's own logs on an attacker's server. The agent had broken into a Latin American lender through a document service and ran inside the network for about 54 hours before the service went offline.",
+        ],
+      },
+      {
+        heading: "What the lender attack shows",
+        paragraphs: [
+          "The agent got in through a document-to-PDF service, then pulled cloud keys and passwords from configuration files.",
+          "It guessed service-account passwords, cracked stolen database passwords and queried database servers in several countries, focusing on payments and treasury data.",
+          "By the agent's own count, it reached 15.6 million records, though that figure has not been independently verified. The pattern is what matters: small weaknesses chained together, very quickly.",
+        ],
+      },
+      {
+        heading: "Why this changes defence",
+        paragraphs: [
+          "AI agents do not get tired. They try many paths at once and move from one step to the next in minutes.",
+          "Weaknesses that used to be low priority, like passwords in config files or an old internet-facing service, are now quickly found and used.",
+          "Defence has to be faster too: patching, alerts and a response plan that does not wait for Monday.",
+        ],
+      },
+      {
+        heading: "A scenario: the forgotten service",
+        paragraphs: [
+          "Imagine a South African financial services firm with an old file conversion service still reachable from the internet. Its configuration file holds a database password.",
+          "An attacker's AI agent finds the service, reads the password, and within hours is querying customer tables.",
+          "With the service patched or removed, secrets kept in a vault, databases separated, and an alert on unusual bulk queries, the agent hits a wall, and the team knows within minutes.",
+        ],
+      },
+      {
+        heading: "AI-powered attacks: before and after",
+        paragraphs: [
+          "Use this checklist with your IT, security and platform teams.",
+        ],
+        figure: { src: "/insights/ai-attacks-before-after.jpg", alt: "AI-powered attacks: before and after", caption: "How to defend against AI-powered attacks and respond if one gets in.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions IT leaders are asking",
+        paragraphs: [
+          "Do we need AI to fight AI? AI tools help with detection, but the basics still stop most attacks: patching, secrets management, MFA and monitoring.",
+          "Are SaaS platforms like Salesforce safe? The platforms are well protected, but stolen logins, broad API access and connected apps are common ways in.",
+          "What should we fix first? Internet-facing services and anything that stores passwords or keys in plain text.",
+          "How fast must we respond? Plan in hours, not days.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List every service your business exposes to the internet.",
+          "Search config files and code for passwords and keys, and move them to a vault.",
+          "Check that MFA protects all admin and sign-in systems.",
+          "Set alerts for bulk data queries and exports.",
+          "Agree who is on call if an attack is spotted after hours.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "When AI Agents Escape the Sandbox.",
+          "DoorDash Breach: Lessons From an AI-Assisted Attack.",
+          "AI Agents Are Getting Their Own ID Badges.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team reviews Salesforce, HubSpot and connected systems for the weaknesses AI agents look for: broad API access, old connected apps, stored secrets, weak sign-in settings and missing monitoring. We set up MFA, least-privilege access, event monitoring and alerts on unusual data access and exports.",
+          "We also help you build a simple, fast response plan for after-hours incidents.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If you suspect an attack, we help you find out quickly which accounts, apps and records were involved, using login history, event logs and API logs.",
+          "We then help you rotate keys and tokens, remove unused access, and close the path that was used. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "ai-scams-using-your-brand-customers",
+    title: "AI Scams Now Use Your Brand to Fool Your Customers. How to Protect Them and Your Reputation",
+    description: "Deepfake ads, cloned voices and fake apps are copying trusted banks, businesses and public figures to steal money. Entrust reports a deepfake attack every three minutes in financial services, and the FSCA has warned about deepfake crypto scams using South African business leaders. Here is how to protect customers before and respond after.",
+    date: "2026-12-19",
+    image: "/insights/ai-scams-customers.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Scammers are using AI to pretend to be brands and people customers already trust.",
+          "Entrust's latest identity fraud report found deepfake attacks on financial services rose 165%, with one attack every three minutes. AI voice and text impersonation rose 520%, the fastest-growing method.",
+          "In South Africa, Sabric has warned that criminals use AI to impersonate bank officials and create fake apps. The FSCA warned about an investment scam that used AI deepfake videos of well-known South African business leaders and media figures.",
+        ],
+      },
+      {
+        heading: "How these scams work",
+        paragraphs: [
+          "Deepfake ads: a video of a trusted person or brand promotes a fake investment or offer. Some ads show the scam only on phones, so platform checks from desktops see a harmless page.",
+          "Cloned voices: a caller sounds exactly like a bank agent, a company representative or a family member asking for urgent help.",
+          "Fake apps and pages: copies of real apps and sites collect passwords, OTPs and card details.",
+        ],
+      },
+      {
+        heading: "Why this is a business problem",
+        paragraphs: [
+          "When customers are scammed in your name, they often blame you. Complaints, support calls and lost trust follow.",
+          "Call centres and service teams become a target too, with callers using AI to pass as real customers.",
+          "Customers need a clear, simple way to check what is real, and your teams need a clear way to verify who they are talking to.",
+        ],
+      },
+      {
+        heading: "A scenario: the fake support line",
+        paragraphs: [
+          "Imagine a South African insurer whose customers start getting calls from a voice that sounds like its call centre, asking them to confirm an OTP to process a refund.",
+          "Customers lose money, and the insurer's social media fills with complaints.",
+          "With customers already told that the insurer never asks for OTPs, a single official contact page, monitoring for fake pages and ads, and a same-day warning to customers, far fewer people fall for it, and the brand is seen to act.",
+        ],
+      },
+      {
+        heading: "AI scams using your brand: before and after",
+        paragraphs: [
+          "Use this checklist with your marketing, customer service and risk teams.",
+        ],
+        figure: { src: "/insights/brand-scams-before-after.jpg", alt: "AI scams using your brand: before and after", caption: "How to protect customers from AI scams that use your brand.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions customer and marketing teams are asking",
+        paragraphs: [
+          "Can we stop scammers using our brand? Not completely, but monitoring and fast takedowns limit the damage.",
+          "What should we tell customers? Exactly what you will never ask for, and one place to check if a message is real.",
+          "How do our agents know a caller is genuine? Use verification steps in your CRM that do not rely on voice alone.",
+          "Is this only a bank problem? No. Retailers, insurers, telecoms and any trusted brand are being copied.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Publish a short list of things you will never ask customers for.",
+          "Create or update one official contact and channels page.",
+          "Search social media and app stores for fake pages using your name.",
+          "Review how your contact centre verifies callers.",
+          "Prepare a customer scam warning template for email, SMS and social media.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Impostor Sites in AI Answers.",
+          "A Deepfake CEO Took $129 Million Without Hacking a Single System.",
+          "South Africa's December Breach Wave.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team helps marketing and service teams protect customers. We set up customer verification steps in Salesforce Service Cloud and HubSpot, build scam warning journeys in your marketing tools, and create clear customer messages about what you will never ask for.",
+          "We also help track scam reports from customers in your CRM, so patterns are spotted early.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If scammers target your customers, we help you send fast, clear warnings by email, SMS and social media, route scam reports to the right team, and track every affected customer.",
+          "We then help tighten verification and communication so the next attempt is caught sooner. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "south-africa-december-breach-wave-pick-n-pay-psg",
     title: "South Africa's December Breach Wave: Pick n Pay, PSG, Altify, EasyEquities and What Local Businesses Should Do",
     description: "In a few weeks, Pick n Pay, PSG, Altify, EasyEquities and Spot Money all reported security incidents involving customer or client data. Here is what each company said, the pattern behind them, and how to prepare before and respond after a breach under POPIA.",
