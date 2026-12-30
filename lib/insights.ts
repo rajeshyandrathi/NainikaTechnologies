@@ -15,6 +15,275 @@ export type Insight = {
 
 const allInsights: Insight[] = [
   {
+    slug: "pepkor-rewards-breach-1-57-million-customers",
+    title: "Pepkor Rewards Breach: 1.57 Million Customers Affected. What Every Retailer With a Loyalty Programme Should Do",
+    description: "Pepkor, owner of Pep and Ackermans, says an attacker took limited personal information from its rewards platform. Emails and rewards numbers of about 1.57 million customers may be affected, and 105,187 may have had more details accessed. Here is what happened, the scam risk, and what retailers should do before and after a breach.",
+    date: "2026-12-30",
+    image: "/insights/pepkor-rewards-breach.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Pepkor, which owns Pep and Ackermans, says an attacker took limited personal information from its rewards platform before being locked out.",
+          "It says the email addresses and rewards numbers of about 1.57 million customers may have been compromised, and 105,187 customers may have had more personal information accessed. That may include names, ID numbers, cell numbers, email addresses and rewards card numbers.",
+          "Pepkor says no banking or payment card details were compromised, because the platform does not store them. Some registration services are paused while the platform is rebuilt, but in-store services and USSD still work.",
+        ],
+      },
+      {
+        heading: "The scam risk",
+        paragraphs: [
+          "Pepkor warned that scam SMSes could use a customer's name and card number and link to a fake verification page. It said it had no reports of fraud linked to the breach.",
+          "This is the real danger of loyalty data. A message that knows your name and card number feels genuine, which makes customers far more likely to click.",
+          "Pepkor advises customers never to share OTPs, passwords or banking details in response to unexpected messages, to change reused passwords, and to consider free protective registration with the Southern African Fraud Prevention Service.",
+        ],
+      },
+      {
+        heading: "The bigger picture",
+        paragraphs: [
+          "This is one of several South African retail and finance incidents in December, after Pick n Pay, PSG, Altify and EasyEquities.",
+          "Loyalty programmes hold large numbers of customers with ID numbers and phone numbers, which makes them valuable targets.",
+          "Pepkor has not said whether former members' data was affected. Its terms say it may keep information for at least four years after someone leaves, which shows why retention matters.",
+        ],
+      },
+      {
+        heading: "A scenario: the rewards SMS",
+        paragraphs: [
+          "Imagine a clothing retailer whose rewards database is breached. Within days, customers get an SMS with their name and rewards number asking them to verify their account on a link.",
+          "Some customers enter their details and OTPs, and lose money from linked accounts. Many blame the retailer.",
+          "With less data kept on former members, ID numbers masked, alerts on bulk lookups, and a same-day warning to customers about what the retailer will never ask for, both the breach and the scams that follow are far smaller.",
+        ],
+      },
+      {
+        heading: "Loyalty and rewards data: before and after",
+        paragraphs: [
+          "Use this checklist with your loyalty, marketing, IT and customer service teams.",
+        ],
+        figure: { src: "/insights/pepkor-before-after.jpg", alt: "Loyalty and rewards data: before and after", caption: "How retailers can protect rewards data and respond after a breach.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions retailers are asking",
+        paragraphs: [
+          "Do we need ID numbers in our rewards programme? Often not. If you do, mask them and limit who can see them.",
+          "How long should we keep former members' data? Only as long as you have a clear purpose, then delete it.",
+          "Should we pause services after a breach? If it protects customers while you fix the gap, yes.",
+          "What should we tell customers? What happened, what data, what you will never ask for, and where to check messages.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "List what personal data your loyalty programme holds and why.",
+          "Delete or anonymise data on former members you no longer need.",
+          "Check who can view or export full ID and cell numbers.",
+          "Set alerts for unusual lookups and exports.",
+          "Prepare an SMS and email scam warning template.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "South Africa's December Breach Wave.",
+          "A Loyalty Database Breach Puts 14 Million Records at Risk.",
+          "AI Scams Now Use Your Brand to Fool Your Customers.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team helps retailers protect loyalty and customer data in Salesforce, HubSpot and marketing platforms. We review what data you keep, set up retention and deletion rules, mask sensitive fields, limit exports and add alerts for unusual access.",
+          "We also prepare customer scam warning journeys you can send within hours.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If your loyalty data is breached, we help you find out quickly which customers and fields were affected, send clear warnings by SMS and email, and track customer reports of scams in your CRM.",
+          "We then help close the gaps and put in place the controls that keep it from happening again. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "information-regulator-enforcement-shoprite-sassa-parliament",
+    title: "The Information Regulator Orders Shoprite, SASSA and Parliament to Fix Data Protection. What It Means for Your Business",
+    description: "South Africa's Information Regulator has issued enforcement notices to Shoprite Checkers, SASSA and Parliament, with tight deadlines and fines of up to R10 million for not complying. It has also warned of a spike in data breaches. Here is what each was told to fix, and what every organisation should check before and after a breach.",
+    date: "2026-12-30",
+    image: "/insights/regulator-enforcement-notices.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "The Information Regulator has issued enforcement notices to Shoprite Checkers, SASSA and Parliament.",
+          "No fines were imposed, but each must fix specific problems within set deadlines. Failing to comply is an offence, and administrative fines can reach R10 million.",
+          "Days later, the Regulator warned of a spike in data breaches at banks, financial services firms, travel agencies and public institutions, and said it will not hesitate to use its powers.",
+        ],
+      },
+      {
+        heading: "What each was told to do",
+        paragraphs: [
+          "Shoprite Checkers: the Regulator found a shared login to a cloud storage bucket was never changed, and that Shoprite did not disclose who was behind its breach despite knowing. It must assess the risk, fix password rules with an outside check, train staff, and notify customers again, naming the attacker.",
+          "SASSA: it must destroy records it is no longer allowed to keep, counted at more than 7.15 million, write an incident response plan and publish a breach notice. The Regulator found it never told affected people about an earlier grant-system flaw.",
+          "Parliament: it must write proper privacy notices and a retention policy, train staff, sign contracts with data-handling suppliers, audit its records and fill its vacant information security post.",
+        ],
+      },
+      {
+        heading: "The lessons for every business",
+        paragraphs: [
+          "Shared logins and old passwords are still a common cause of breaches.",
+          "Keeping data you no longer need is a risk in itself, and now a compliance issue.",
+          "Telling people what happened, honestly and fully, is part of the law, not just good manners.",
+          "An incident response plan, a retention policy and supplier contracts are basic expectations, and the Regulator will ask for evidence.",
+        ],
+      },
+      {
+        heading: "A scenario: the Regulator calls",
+        paragraphs: [
+          "Imagine a mid-sized South African insurer that reports a breach. The Regulator asks for its incident response plan, retention policy, supplier contracts and evidence of staff training.",
+          "The insurer has some of these, but nothing is written down or up to date. It now faces an enforcement notice with tight deadlines.",
+          "With these documents in place and evidence kept of the controls in use, the same conversation is short, and the focus stays on fixing the breach.",
+        ],
+      },
+      {
+        heading: "POPIA readiness: before and after",
+        paragraphs: [
+          "Use this checklist to check your own readiness.",
+        ],
+        figure: { src: "/insights/enforcement-before-after.jpg", alt: "POPIA readiness: before and after", caption: "What the Information Regulator enforcement notices mean for every organisation.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions businesses are asking",
+        paragraphs: [
+          "Will the Regulator really fine companies? It has issued fines before, and non-compliance with an enforcement notice is an offence with fines up to R10 million.",
+          "Do we need to name the attacker? The Shoprite notice shows the Regulator expects full and honest disclosure where you know.",
+          "What is a retention policy? A written rule for how long you keep each type of personal data, and how you delete it.",
+          "Does this apply to small businesses? Yes. POPIA applies to any organisation processing personal information.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Find and remove any shared logins on systems holding personal data.",
+          "Check you have a written incident response plan, and who owns it.",
+          "Write or update your data retention policy.",
+          "List suppliers that handle personal data and check you have contracts.",
+          "Keep evidence of training and security controls.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "FNB's R1 Million POPIA Fine and the Standard Bank Breach.",
+          "Pepkor Rewards Breach: 1.57 Million Customers Affected.",
+          "South Africa's December Breach Wave.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team helps South African organisations get POPIA-ready in the systems they use every day, such as Salesforce and HubSpot. We remove shared logins, set up named users and MFA, build retention and deletion rules, and produce the evidence the Regulator asks for.",
+          "We also help write a practical incident response plan and supplier checklist.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If you have had a breach or received questions from the Regulator, we help you gather the facts quickly from audit trails and logs, prepare notifications, and put in place the fixes the Regulator expects.",
+          "We then help you keep clear evidence that the controls are working. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "december-breaches-attackers-took-the-keys",
+    title: "December's Biggest Breaches: Attackers Took the Data and the Keys. Lessons From Vagaro, Guitar Center, Abbott and Avant",
+    description: "In several of December's largest breaches, encryption failed because attackers also took the keys. Vagaro, Guitar Center, Abbott and Avant together affected tens of millions of people, through AI-enabled tools, legacy apps, voice phishing and a vendor login. Here are the lessons and what to do before and after.",
+    date: "2026-12-30",
+    image: "/insights/encryption-keys-stolen.jpg",
+    sections: [
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Some of December's largest breaches share an uncomfortable lesson: encryption does not help when the key sits next to the data.",
+          "At Vagaro, an intruder using automated, AI-enabled tools took data on about 16.9 million people, and later the company found the key to its encrypted passwords had been taken too.",
+          "At Guitar Center, attackers found an API key in a legacy cloud app, reached the transaction database and also took the key protecting stored card numbers, affecting about 4.4 million customers.",
+        ],
+      },
+      {
+        heading: "Two more ways in",
+        paragraphs: [
+          "Abbott's cancer diagnostics business said attackers used voice phishing. State filings list about 14.5 million people, and the exposed data can include ID numbers, financial details and medical information.",
+          "Avant's attackers used a third-party vendor's login. The activity was found 202 days after the earliest known access, affecting about 11 million people.",
+          "Each breach used a different route, but all came down to basics: keys, old systems, people and vendors.",
+        ],
+      },
+      {
+        heading: "What these breaches teach",
+        paragraphs: [
+          "Store passwords with proper one-way hashing, so there is no key to steal.",
+          "Keep encryption keys in a dedicated vault, never in the same app or config as the data.",
+          "Legacy apps and hardcoded secrets are easy ways in. Retire or lock them down.",
+          "Train staff to verify callers, and monitor every vendor account that can reach sensitive data.",
+        ],
+      },
+      {
+        heading: "A scenario: the old integration",
+        paragraphs: [
+          "Imagine a South African retailer with an old integration app that connects its website to its order database. The app has an API key written into its code, and the card encryption key sits in the same server's config.",
+          "An attacker finds the key, queries the database and takes the encryption key too. Years of order data is now readable.",
+          "With the integration retired or rebuilt, secrets moved to a vault and access monitored, the attacker finds nothing useful.",
+        ],
+      },
+      {
+        heading: "Keys, legacy systems and vendors: before and after",
+        paragraphs: [
+          "Use this checklist with your IT, security and integration teams.",
+        ],
+        figure: { src: "/insights/keys-before-after.jpg", alt: "Keys, legacy systems and vendors: before and after", caption: "Lessons from December's biggest breaches.", width: 1400, height: 700 },
+      },
+      {
+        heading: "Questions IT and security teams are asking",
+        paragraphs: [
+          "Is encryption enough? Only if the keys are separate, protected and rotated.",
+          "Where do we start? Find hardcoded keys and passwords in code and config, and old apps still connected to live data.",
+          "How do we manage vendor risk? List every vendor account with access, give it the least access it needs, and alert on unusual logins.",
+          "Does this apply to Salesforce and SaaS? Yes. Connected apps, API keys and integration users are the SaaS version of the same risks.",
+        ],
+      },
+      {
+        heading: "What to do this week",
+        paragraphs: [
+          "Scan code and config files for API keys and passwords.",
+          "Check how passwords are stored in your own apps.",
+          "List legacy apps and integrations still connected to customer data.",
+          "Review vendor and integration user access.",
+          "Run a quick session on verifying callers for support and IT staff.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Attackers Now Send AI Agents to Break In.",
+          "Your Suppliers Are Now Your Biggest Breach Risk.",
+          "GitHub Breach: Customer Data in Vendor Copies.",
+        ],
+      },
+      {
+        heading: "How Nainika can help before an incident",
+        paragraphs: [
+          "Nainika's Team reviews Salesforce, HubSpot and integration setups for the weaknesses these breaches used: hardcoded keys, old connected apps, broad integration users and unmonitored vendor access. We move secrets to named credentials and vaults, tighten access and set up monitoring and alerts.",
+          "We also help retire legacy integrations safely.",
+        ],
+      },
+      {
+        heading: "How Nainika can help after an incident",
+        paragraphs: [
+          "If you have been breached, we help you find which keys, tokens and integrations were exposed, rotate them, and review what data was accessed.",
+          "We then help rebuild integrations with security built in. Get in touch through nainikatechnologies.co.za.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "deepfake-ceo-129-million-payment-fraud",
     title: "A Deepfake CEO Took $129 Million Without Hacking a Single System. How to Protect Your Payments From AI Fraud",
     description: "US prosecutors say three people used AI to clone a CEO's voice and image, plus fake lawyers, to get accounting staff to wire $129 million. In South Africa, deepfake incidents rose 269% and digital banking crime losses reached R2.4 billion. Here is how AI payment fraud works and how to stop it before and after it strikes.",
